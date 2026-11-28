@@ -1,0 +1,11 @@
+Meeting Agenda Week 8 
+
+To happen online 28/11/2026 6-7pm
+Leader / Note Taker - Reuban Karthik
+
+Note the term week 8 is only used to facilitate the working process and easier to locate and segregate work, not intended to represent the time the work was produced.
+
+Agenda 
+Confirm if minutes week 3 is finalised or any further pending changes from further suggestions, confirm minutes week 4 is ready to be committed for v1, once v1 is done then confirm status of cross system activity diagram and data analysis check suggestions changes etc.
+Use week 4 data analysis table as a beginning place, and also refer to FR and QR to brainstorm a wider data analysis as to what each subsystem needs and provides 
+Agree on a convention to do it: discuss consistencies such as same naming so the interfaces match in naming for part B etc, discuss how much microservices are going to be used per subsystem, component name and boundaries must be consistent and must be thought through as it could cause ripple effect into task 5 if names are later decided to change, so be thorough with task 4 before you move into 5, discuss what runs on user’s device and what on cloud, what each one is responsible for.
