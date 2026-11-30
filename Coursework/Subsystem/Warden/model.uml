@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_MMme8OKvEfGLUaiD-2sg8Q" name="model">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_MPk6cOKvEfGLUaiD-2sg8Q">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_XU-sIOKwEfGLUaiD-2sg8Q" name="Manage Maintenance Requests " node="__V4DIOK5EfGLUaiD-2sg8Q _syytAOK6EfGLUaiD-2sg8Q _uGABUOK6EfGLUaiD-2sg8Q _LWPasOLbEfGLUaiD-2sg8Q _MDgJUOLbEfGLUaiD-2sg8Q _MjssUOLbEfGLUaiD-2sg8Q _NM9EsOLbEfGLUaiD-2sg8Q _wAdDYOLcEfGLUaiD-2sg8Q _1VtQ0OLcEfGLUaiD-2sg8Q _YgRhIOLdEfGLUaiD-2sg8Q _ieh6AOLdEfGLUaiD-2sg8Q _Qwt_AOLeEfGLUaiD-2sg8Q _HfdHoOLhEfGLUaiD-2sg8Q _aJHKYOLhEfGLUaiD-2sg8Q _mvGagOLhEfGLUaiD-2sg8Q _UUycAOuMEfGx6vE-G00Uqw _YZN6wOuMEfGx6vE-G00Uqw _pT8AsOLfEfGLUaiD-2sg8Q" group="_wM9K8OKzEfGLUaiD-2sg8Q _09-C4OKzEfGLUaiD-2sg8Q">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Kz_-YOLdEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_syytAOK6EfGLUaiD-2sg8Q" source="__V4DIOK5EfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_eDKsgOLeEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q" target="_LWPasOLbEfGLUaiD-2sg8Q" source="_Qwt_AOLeEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_fFoPEOLeEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q" target="_MDgJUOLbEfGLUaiD-2sg8Q" source="_LWPasOLbEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Eaz80OLfEfGLUaiD-2sg8Q" target="__V4DIOK5EfGLUaiD-2sg8Q" source="_MDgJUOLbEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_kuLhEOLgEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_pT8AsOLfEfGLUaiD-2sg8Q" source="_syytAOK6EfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_tw_lYOLgEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_uGABUOK6EfGLUaiD-2sg8Q" source="_pT8AsOLfEfGLUaiD-2sg8Q">
+      <guard xmi:type="uml:LiteralString" xmi:id="_jHUxUOuOEfGx6vE-G00Uqw" name="LiteralString1" value="Needs Contractor"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_uxh1UOLgEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_wAdDYOLcEfGLUaiD-2sg8Q" source="_pT8AsOLfEfGLUaiD-2sg8Q">
+      <guard xmi:type="uml:LiteralString" xmi:id="_QWwOQOuOEfGx6vE-G00Uqw" name="LiteralString1" value="Can resolve on-site"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_CXHU0OLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_YgRhIOLdEfGLUaiD-2sg8Q" source="_wAdDYOLcEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_MydSUOLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_HfdHoOLhEfGLUaiD-2sg8Q" source="_YgRhIOLdEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_d2FycOLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_aJHKYOLhEfGLUaiD-2sg8Q" source="_HfdHoOLhEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_fkdYwOLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_1VtQ0OLcEfGLUaiD-2sg8Q" source="_aJHKYOLhEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_iqZO8OLhEfGLUaiD-2sg8Q" target="_MjssUOLbEfGLUaiD-2sg8Q" source="_1VtQ0OLcEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_jbf7wOLhEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q" target="_NM9EsOLbEfGLUaiD-2sg8Q" source="_MjssUOLbEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_oGwxAOLhEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q" target="_mvGagOLhEfGLUaiD-2sg8Q" source="_NM9EsOLbEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_CRKBUOLiEfGLUaiD-2sg8Q" name="" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_ieh6AOLdEfGLUaiD-2sg8Q" source="_pT8AsOLfEfGLUaiD-2sg8Q">
+      <guard xmi:type="uml:LiteralString" xmi:id="_fHZ_IOuOEfGx6vE-G00Uqw" name="LiteralString1" value="Emergency call-out"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_HaDNwOLiEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_aJHKYOLhEfGLUaiD-2sg8Q" source="_ieh6AOLdEfGLUaiD-2sg8Q"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_hf4kUOuMEfGx6vE-G00Uqw" inPartition="_09-C4OKzEfGLUaiD-2sg8Q" target="_LWPasOLbEfGLUaiD-2sg8Q" source="_UUycAOuMEfGx6vE-G00Uqw">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_hgK4MOuMEfGx6vE-G00Uqw" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_hgK4MeuMEfGx6vE-G00Uqw" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_kaMZUOuMEfGx6vE-G00Uqw" inPartition="_09-C4OKzEfGLUaiD-2sg8Q" target="_YZN6wOuMEfGx6vE-G00Uqw" source="_NM9EsOLbEfGLUaiD-2sg8Q">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_kaiXkOuMEfGx6vE-G00Uqw" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_kaiXkeuMEfGx6vE-G00Uqw" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_xEuq4OuPEfGx6vE-G00Uqw" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q" target="_aJHKYOLhEfGLUaiD-2sg8Q" source="_uGABUOK6EfGLUaiD-2sg8Q"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_wM9K8OKzEfGLUaiD-2sg8Q" name="Warden" node="__V4DIOK5EfGLUaiD-2sg8Q _syytAOK6EfGLUaiD-2sg8Q _uGABUOK6EfGLUaiD-2sg8Q _wAdDYOLcEfGLUaiD-2sg8Q _1VtQ0OLcEfGLUaiD-2sg8Q _YgRhIOLdEfGLUaiD-2sg8Q _ieh6AOLdEfGLUaiD-2sg8Q _pT8AsOLfEfGLUaiD-2sg8Q _HfdHoOLhEfGLUaiD-2sg8Q _aJHKYOLhEfGLUaiD-2sg8Q" edge="_Kz_-YOLdEfGLUaiD-2sg8Q _kuLhEOLgEfGLUaiD-2sg8Q _tw_lYOLgEfGLUaiD-2sg8Q _uxh1UOLgEfGLUaiD-2sg8Q _CXHU0OLhEfGLUaiD-2sg8Q _MydSUOLhEfGLUaiD-2sg8Q _d2FycOLhEfGLUaiD-2sg8Q _fkdYwOLhEfGLUaiD-2sg8Q _CRKBUOLiEfGLUaiD-2sg8Q _HaDNwOLiEfGLUaiD-2sg8Q _xEuq4OuPEfGx6vE-G00Uqw"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_09-C4OKzEfGLUaiD-2sg8Q" name="Warden Subsystem" node="_LWPasOLbEfGLUaiD-2sg8Q _MDgJUOLbEfGLUaiD-2sg8Q _MjssUOLbEfGLUaiD-2sg8Q _NM9EsOLbEfGLUaiD-2sg8Q _Qwt_AOLeEfGLUaiD-2sg8Q _mvGagOLhEfGLUaiD-2sg8Q _UUycAOuMEfGx6vE-G00Uqw _YZN6wOuMEfGx6vE-G00Uqw" edge="_eDKsgOLeEfGLUaiD-2sg8Q _fFoPEOLeEfGLUaiD-2sg8Q _jbf7wOLhEfGLUaiD-2sg8Q _oGwxAOLhEfGLUaiD-2sg8Q _hf4kUOuMEfGx6vE-G00Uqw _kaMZUOuMEfGx6vE-G00Uqw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="__V4DIOK5EfGLUaiD-2sg8Q" name="Review maintenance ticket" incoming="_Eaz80OLfEfGLUaiD-2sg8Q" outgoing="_Kz_-YOLdEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_syytAOK6EfGLUaiD-2sg8Q" name="Claim ticket " incoming="_Kz_-YOLdEfGLUaiD-2sg8Q" outgoing="_kuLhEOLgEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_uGABUOK6EfGLUaiD-2sg8Q" name="Escalate to central accommodation contractors" incoming="_tw_lYOLgEfGLUaiD-2sg8Q" outgoing="_xEuq4OuPEfGx6vE-G00Uqw" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_LWPasOLbEfGLUaiD-2sg8Q" name="Receive and prioritise maintenance tickets using AI" incoming="_eDKsgOLeEfGLUaiD-2sg8Q _hf4kUOuMEfGx6vE-G00Uqw" outgoing="_fFoPEOLeEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_hf81wOuMEfGx6vE-G00Uqw" name="InputPin1">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_hf9c0OuMEfGx6vE-G00Uqw" value="1"/>
+      </inputValue>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_MDgJUOLbEfGLUaiD-2sg8Q" name="Make a work queue with tickets to resolve" incoming="_fFoPEOLeEfGLUaiD-2sg8Q" outgoing="_Eaz80OLfEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_MjssUOLbEfGLUaiD-2sg8Q" name="Update ticket status as closed" incoming="_iqZO8OLhEfGLUaiD-2sg8Q" outgoing="_jbf7wOLhEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_NM9EsOLbEfGLUaiD-2sg8Q" name="Notify the respective student" incoming="_jbf7wOLhEfGLUaiD-2sg8Q" outgoing="_oGwxAOLhEfGLUaiD-2sg8Q _kaMZUOuMEfGx6vE-G00Uqw" inPartition="_09-C4OKzEfGLUaiD-2sg8Q">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_kaSf8OuMEfGx6vE-G00Uqw" name="OutputPin1">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_kaTuEOuMEfGx6vE-G00Uqw" value="1"/>
+      </outputValue>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_wAdDYOLcEfGLUaiD-2sg8Q" name="Perform on-site repair " incoming="_uxh1UOLgEfGLUaiD-2sg8Q" outgoing="_CXHU0OLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_1VtQ0OLcEfGLUaiD-2sg8Q" name="Close ticket" incoming="_fkdYwOLhEfGLUaiD-2sg8Q" outgoing="_iqZO8OLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_YgRhIOLdEfGLUaiD-2sg8Q" name="Log used and reorder spare parts" incoming="_CXHU0OLhEfGLUaiD-2sg8Q" outgoing="_MydSUOLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_ieh6AOLdEfGLUaiD-2sg8Q" name="Use emergency contractor call-out" incoming="_CRKBUOLiEfGLUaiD-2sg8Q" outgoing="_HaDNwOLiEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_Qwt_AOLeEfGLUaiD-2sg8Q" name="" outgoing="_eDKsgOLeEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_pT8AsOLfEfGLUaiD-2sg8Q" name="Classify ticket" incoming="_kuLhEOLgEfGLUaiD-2sg8Q" outgoing="_tw_lYOLgEfGLUaiD-2sg8Q _uxh1UOLgEfGLUaiD-2sg8Q _CRKBUOLiEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_HfdHoOLhEfGLUaiD-2sg8Q" name="Capture proof-of-repair" incoming="_MydSUOLhEfGLUaiD-2sg8Q" outgoing="_d2FycOLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_aJHKYOLhEfGLUaiD-2sg8Q" name="" incoming="_d2FycOLhEfGLUaiD-2sg8Q _HaDNwOLiEfGLUaiD-2sg8Q _xEuq4OuPEfGx6vE-G00Uqw" outgoing="_fkdYwOLhEfGLUaiD-2sg8Q" inPartition="_wM9K8OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_mvGagOLhEfGLUaiD-2sg8Q" name="" incoming="_oGwxAOLhEfGLUaiD-2sg8Q" inPartition="_09-C4OKzEfGLUaiD-2sg8Q"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_UUycAOuMEfGx6vE-G00Uqw" name="Maintenance request" outgoing="_hf4kUOuMEfGx6vE-G00Uqw" inPartition="_09-C4OKzEfGLUaiD-2sg8Q">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_UU04QOuMEfGx6vE-G00Uqw" value="1"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_YZN6wOuMEfGx6vE-G00Uqw" name="Closure notification" incoming="_kaMZUOuMEfGx6vE-G00Uqw" inPartition="_09-C4OKzEfGLUaiD-2sg8Q">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_YZOh0OuMEfGx6vE-G00Uqw" value="1"/>
+    </node>
+  </packagedElement>
+</uml:Model>
