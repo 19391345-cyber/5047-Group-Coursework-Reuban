@@ -1,0 +1,1133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_oy4cAMG3EfGJGtPgpl5Zew" selectedViews="_o0toAMG3EfGJGtPgpl5Zew _o1zNIMG3EfGJGtPgpl5Zew _o2w2cMG3EfGJGtPgpl5Zew _o3AuEMG3EfGJGtPgpl5Zew _o3NiYMG3EfGJGtPgpl5Zew _o3XTYMG3EfGJGtPgpl5Zew _o3tRoMG3EfGJGtPgpl5Zew _o3_lgMG3EfGJGtPgpl5Zew _o4LywMG3EfGJGtPgpl5Zew _o4UVoMG3EfGJGtPgpl5Zew _o4k0UMG3EfGJGtPgpl5Zew" version="15.4.1.202403191723">
+    <semanticResources>UniDorm_Accommodation_Office.uml</semanticResources>
+    <semanticResources>pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml</semanticResources>
+    <semanticResources>pathmap://UML_PROFILES/Ecore.profile.uml</semanticResources>
+    <semanticResources>pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml</semanticResources>
+    <semanticResources>pathmap://UML_PROFILES/Standard.profile.uml</semanticResources>
+    <semanticResources>pathmap://UML_METAMODELS/UML.metamodel.uml</semanticResources>
+    <semanticResources>pathmap://UML_METAMODELS/Ecore.metamodel.uml</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o0toAMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.properties.uml/description/umlProperties.odesign#//@ownedViewpoints[name='UmlProperties']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o1zNIMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_KjKlQOg8EfG23b_dtWICaQ" name="UniDorm Accommodation Office Staff" repPath="#_KizY4Og8EfG23b_dtWICaQ" changeId="1795944445295">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']"/>
+        <target xmi:type="uml:Model" href="UniDorm_Accommodation_Office.uml#_ozYLQMG3EfGJGtPgpl5Zew"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o2w2cMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.deployment/description/papyrus_deployment.odesign#//@ownedViewpoints[name='DeploymentDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o3AuEMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.component/description/papyrus_component.odesign#//@ownedViewpoints[name='ComponentDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o3NiYMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o3XTYMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.pkg/description/papyrus_package.odesign#//@ownedViewpoints[name='PackageDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o3tRoMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.activity/description/papyrus_activity.odesign#//@ownedViewpoints[name='ActivityDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o3_lgMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.compositestructure/description/papyrus_compositestructure.odesign#//@ownedViewpoints[name='CompositeStructureDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o4LywMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.statemachine/description/papyrus_statemachine.odesign#//@ownedViewpoints[name='StateMachineDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o4UVoMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.communication/description/papyrus_communication.odesign#//@ownedViewpoints[name='CommunicationDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_o4k0UMG3EfGJGtPgpl5Zew">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']"/>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_KizY4Og8EfG23b_dtWICaQ" synchronized="false">
+    <eAnnotations xmi:type="description:DAnnotation" uid="_KktdYOg8EfG23b_dtWICaQ" source="Papyrus-SiriusDiagram">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_KkuEcOg8EfG23b_dtWICaQ" key="Papyrus-SiriusDiagram-ImplementationId" value="org.eclipse.papyrus.sirius.uml.diagram.usecase"/>
+    </eAnnotations>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_Kj4-AOg8EfG23b_dtWICaQ" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_Kj4-Aeg8EfG23b_dtWICaQ" type="Sirius" element="_KizY4Og8EfG23b_dtWICaQ" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_LjAxUOg_EfG23b_dtWICaQ" type="2001" element="_Li8f4Og_EfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_LjBYYOg_EfG23b_dtWICaQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_LjBYYeg_EfG23b_dtWICaQ" x="55" y="-60"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_LjG38Og_EfG23b_dtWICaQ" type="3005" element="_Li9G8Og_EfG23b_dtWICaQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_LjG38eg_EfG23b_dtWICaQ" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LjG38ug_EfG23b_dtWICaQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_LjAxUeg_EfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LjAxUug_EfG23b_dtWICaQ" x="195" y="325" width="151" height="126"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_3VfAsOhBEfG23b_dtWICaQ" type="2001" element="_3VXE4OhBEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_3VfnwOhBEfG23b_dtWICaQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_3VfnwehBEfG23b_dtWICaQ" x="-81" y="-18"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_3VmVcOhBEfG23b_dtWICaQ" type="3005" element="_3VYTAOhBEfG23b_dtWICaQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_3VmVcehBEfG23b_dtWICaQ" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3VmVcuhBEfG23b_dtWICaQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_3VfAsehBEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3VfAsuhBEfG23b_dtWICaQ" x="1545" y="200" width="86" height="56"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_tb8y8OhFEfG23b_dtWICaQ" type="2001" element="_tbzpAOhFEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_tb9aAOhFEfG23b_dtWICaQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_tb9aAehFEfG23b_dtWICaQ" x="-32" y="-18"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_tcEHsOhFEfG23b_dtWICaQ" type="3005" element="_tb03IOhFEfG23b_dtWICaQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_tcEHsehFEfG23b_dtWICaQ" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tcEHsuhFEfG23b_dtWICaQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_tb8y8ehFEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tb8y8uhFEfG23b_dtWICaQ" x="1505" y="600" width="111" height="78"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_9GGXoOhFEfG23b_dtWICaQ" type="2001" element="_9F90wOhFEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_9GGXo-hFEfG23b_dtWICaQ" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_9GGXpOhFEfG23b_dtWICaQ" x="-66" y="-18"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_9GO6gOhFEfG23b_dtWICaQ" type="3005" element="_9F-b0OhFEfG23b_dtWICaQ">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_9GO6gehFEfG23b_dtWICaQ" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9GO6guhFEfG23b_dtWICaQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_9GGXoehFEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9GGXouhFEfG23b_dtWICaQ" x="1505" y="725" width="110" height="80"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_qzOnwOhGEfG23b_dtWICaQ" type="2002" element="_qym8sOhGEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_qzQc8OhGEfG23b_dtWICaQ" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_qzY_0OhGEfG23b_dtWICaQ" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_qzbcEOhGEfG23b_dtWICaQ" type="3008" element="_qy7s0OhGEfG23b_dtWICaQ">
+              <children xmi:type="notation:Node" xmi:id="_qzcDIOhGEfG23b_dtWICaQ" visible="false" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_qzcqMOhGEfG23b_dtWICaQ" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_-59sgOhGEfG23b_dtWICaQ" type="3007" element="_NowyUOg-EfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_-5-TkOhGEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_-5-TkehGEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_-6EaMOhGEfG23b_dtWICaQ" type="3005" element="_NoxZYOg-EfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_-6EaMehGEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-6EaMuhGEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_-59sgehGEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-59sguhGEfG23b_dtWICaQ" x="77" y="-4" width="158" height="51"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="__gsVUOhGEfG23b_dtWICaQ" type="3007" element="_ZTFkEOhBEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="__gs8YOhGEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="__gs8YehGEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="__gwmwOhGEfG23b_dtWICaQ" type="3005" element="_ZTGyMOhBEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="__gwmwehGEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="__gwmwuhGEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="__gsVUehGEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="__gsVUuhGEfG23b_dtWICaQ" x="67" y="46" width="188" height="45"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_DhTEAOhHEfG23b_dtWICaQ" type="3007" element="_UA2Y8OhCEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_DhTEA-hHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_DhTEBOhHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_Dhn0IOhHEfG23b_dtWICaQ" type="3005" element="_UA3AAOhCEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_Dhn0IehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Dhn0IuhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_DhTEAehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DhTEAuhHEfG23b_dtWICaQ" x="77" y="90" width="168" height="41"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_EByh8OhHEfG23b_dtWICaQ" type="3007" element="_j5zOoOhCEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_EBzJAOhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_EBzJAehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_EB4BgOhHEfG23b_dtWICaQ" type="3005" element="_j5z1sOhCEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_EB4BgehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EB4BguhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_EByh8ehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EByh8uhHEfG23b_dtWICaQ" x="81" y="130" width="159" height="46"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_E0iNgOhHEfG23b_dtWICaQ" type="3007" element="_KXrCwOhDEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_E0i0kOhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_E0i0kehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_E0nGAOhHEfG23b_dtWICaQ" type="3005" element="_KXsQ4OhDEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_E0nGAehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_E0nGAuhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_E0iNgehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_E0iNguhHEfG23b_dtWICaQ" x="68" y="423" width="186" height="44"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_GMZYUOhHEfG23b_dtWICaQ" type="3007" element="_XxzsoOhDEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_GMZ_YOhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_GMZ_YehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_GMgGAOhHEfG23b_dtWICaQ" type="3005" element="_Xx06wOhDEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_GMgGAehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GMgGAuhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_GMZYUehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GMZYUuhHEfG23b_dtWICaQ" x="72" y="466" width="178" height="60"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_GksjkOhHEfG23b_dtWICaQ" type="3007" element="___eqcOhDEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_GktKoOhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_GktKoehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_GkxcEOhHEfG23b_dtWICaQ" type="3005" element="___fRgOhDEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_GkxcEehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GkxcEuhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_GksjkehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GksjkuhHEfG23b_dtWICaQ" x="59" y="525" width="204" height="46"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_HELU4OhHEfG23b_dtWICaQ" type="3007" element="_IMZBgOhEEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_HEL78OhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_HEL78ehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_HEQ0cOhHEfG23b_dtWICaQ" type="3005" element="_IMZokOhEEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_HEQ0cehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HEQ0cuhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_HELU4ehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HELU4uhHEfG23b_dtWICaQ" x="74" y="570" width="174" height="56"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_HmVmwOhHEfG23b_dtWICaQ" type="3007" element="_XZNxAOhEEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_HmWN0OhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_HmWN0ehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_HmcUcOhHEfG23b_dtWICaQ" type="3005" element="_XZOYEOhEEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_HmcUcehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HmcUcuhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_HmVmwehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HmVmwuhHEfG23b_dtWICaQ" x="84" y="625" width="154" height="56"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_Wngf4OhHEfG23b_dtWICaQ" type="3007" element="_sX-C4OhEEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_WnhG8OhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_WnhG8ehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_Wnn0oOhHEfG23b_dtWICaQ" type="3005" element="_sX_RAOhEEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_WnobsOhHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WnobsehHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_Wngf4ehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wngf4uhHEfG23b_dtWICaQ" x="77" y="680" width="178" height="60"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_XrcCEOhHEfG23b_dtWICaQ" type="3007" element="_kr9ZcOhEEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_XrcpIOhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_XrcpIehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_XrgTgOhHEfG23b_dtWICaQ" type="3005" element="_kr-AgOhEEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_XrgTgehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_XrgTguhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_XrcCEehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_XrcCEuhHEfG23b_dtWICaQ" x="90" y="739" width="142" height="40"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_YeOJ4OhHEfG23b_dtWICaQ" type="3007" element="_xFjMUOhEEfG23b_dtWICaQ">
+                  <children xmi:type="notation:Node" xmi:id="_YePYAOhHEfG23b_dtWICaQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_YePYAehHEfG23b_dtWICaQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_YeU3kOhHEfG23b_dtWICaQ" type="3005" element="_xFjzYOhEEfG23b_dtWICaQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_YeU3kehHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YeU3kuhHEfG23b_dtWICaQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_YeOJ4ehHEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YeOJ4uhHEfG23b_dtWICaQ" x="68" y="778" width="196" height="66"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_Uf78gOsSEfGhaKenmYWxGA" type="3007" element="_AYGEgOsSEfGhaKenmYWxGA">
+                  <children xmi:type="notation:Node" xmi:id="_Uf8jkOsSEfGhaKenmYWxGA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_Uf8jkesSEfGhaKenmYWxGA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_UgA1AOsSEfGhaKenmYWxGA" type="3005" element="_AYGrkOsSEfGhaKenmYWxGA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_UgA1AesSEfGhaKenmYWxGA" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UgA1AusSEfGhaKenmYWxGA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_Uf78gesSEfGhaKenmYWxGA" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Uf78gusSEfGhaKenmYWxGA" x="93" y="266" width="135" height="50"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_YXKswOsSEfGhaKenmYWxGA" type="3007" element="_VQhr8OsSEfGhaKenmYWxGA">
+                  <children xmi:type="notation:Node" xmi:id="_YXL64OsSEfGhaKenmYWxGA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_YXL64esSEfGhaKenmYWxGA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_YXOXIOsSEfGhaKenmYWxGA" type="3005" element="_VQiTAOsSEfGhaKenmYWxGA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_YXOXIesSEfGhaKenmYWxGA" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YXOXIusSEfGhaKenmYWxGA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_YXKswesSEfGhaKenmYWxGA" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YXKswusSEfGhaKenmYWxGA" x="101" y="315" width="120" height="55"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_oe4XMOsSEfGhaKenmYWxGA" type="3007" element="_dVCU8OsSEfGhaKenmYWxGA">
+                  <children xmi:type="notation:Node" xmi:id="_oe4-QOsSEfGhaKenmYWxGA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_oe4-QesSEfGhaKenmYWxGA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_oe6zcOsSEfGhaKenmYWxGA" type="3005" element="_dVCU8esSEfGhaKenmYWxGA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_oe6zcesSEfGhaKenmYWxGA" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oe6zcusSEfGhaKenmYWxGA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_oe4XMesSEfGhaKenmYWxGA" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oe4XMusSEfGhaKenmYWxGA" x="83" y="369" width="155" height="55"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_g_yS8OsTEfGhaKenmYWxGA" type="3007" element="_Yvl-YOsTEfGhaKenmYWxGA">
+                  <children xmi:type="notation:Node" xmi:id="_g_y6AOsTEfGhaKenmYWxGA" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_g_y6AesTEfGhaKenmYWxGA" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_g_1WQOsTEfGhaKenmYWxGA" type="3005" element="_YvmlcOsTEfGhaKenmYWxGA">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_g_1WQesTEfGhaKenmYWxGA" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_g_1WQusTEfGhaKenmYWxGA"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_g_yS8esTEfGhaKenmYWxGA" fontName="Segoe UI" bold="true"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_g_yS8usTEfGhaKenmYWxGA" x="58" y="212" width="205" height="55"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_qzcqMehGEfG23b_dtWICaQ"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_qzcqMuhGEfG23b_dtWICaQ"/>
+                <styles xmi:type="notation:DrawerStyle" xmi:id="_qzfGcOhGEfG23b_dtWICaQ"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_qzbcEehGEfG23b_dtWICaQ" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qzbcEuhGEfG23b_dtWICaQ" width="296" height="861"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_qzY_0ehGEfG23b_dtWICaQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_qzY_0uhGEfG23b_dtWICaQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_qzOnwehGEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qzOnwuhGEfG23b_dtWICaQ" x="1115" y="-20"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_Kj4-Aug8EfG23b_dtWICaQ"/>
+        <edges xmi:type="notation:Edge" xmi:id="_-6FBQOhGEfG23b_dtWICaQ" type="4001" element="_aPLOUOhAEfG23b_dtWICaQ" source="_-59sgOhGEfG23b_dtWICaQ" target="_LjAxUOg_EfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_-6FoUOhGEfG23b_dtWICaQ" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-6FoUehGEfG23b_dtWICaQ" x="1" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-6FoUuhGEfG23b_dtWICaQ" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-6FoU-hGEfG23b_dtWICaQ" x="-1" y="19"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-6FoVOhGEfG23b_dtWICaQ" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-6FoVehGEfG23b_dtWICaQ" x="2" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_-6FBQehGEfG23b_dtWICaQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_-6FBQuhGEfG23b_dtWICaQ" fontName="Segoe UI" bold="true"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_-6FBQ-hGEfG23b_dtWICaQ" points="[1, 4, 921, -357]$[-933, 337, -13, -24]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-6FoVuhGEfG23b_dtWICaQ" id="(0.03164556962025317,0.5882352941176471)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MHeoQOvMEfGZtYl2EbiWTg" id="(0.5827814569536424,0.6349206349206349)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="__gx04uhGEfG23b_dtWICaQ" type="4001" element="_F3yzkOhCEfG23b_dtWICaQ" source="_3VfAsOhBEfG23b_dtWICaQ" target="__gsVUOhGEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="__gzDAOhGEfG23b_dtWICaQ" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__gzDAehGEfG23b_dtWICaQ" x="5" y="-1"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__gzDAuhGEfG23b_dtWICaQ" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__gzDA-hGEfG23b_dtWICaQ" x="4" y="3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="__gzDBOhGEfG23b_dtWICaQ" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__gzDBehGEfG23b_dtWICaQ" x="10" y="2"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="__gx04-hGEfG23b_dtWICaQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="__gx05OhGEfG23b_dtWICaQ" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__gx05ehGEfG23b_dtWICaQ" points="[-43, -27, 142, 88]$[-233, -127, -48, -12]"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__gzqEOhGEfG23b_dtWICaQ" id="(1.1478162544169612,1.1094890510948905)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_Hmc7jOhHEfG23b_dtWICaQ" type="4001" element="_1RsnMOhFEfG23b_dtWICaQ" source="_HmVmwOhHEfG23b_dtWICaQ" target="_tb8y8OhFEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_HmdikOhHEfG23b_dtWICaQ" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HmdikehHEfG23b_dtWICaQ" x="6" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_HmdikuhHEfG23b_dtWICaQ" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Hmdik-hHEfG23b_dtWICaQ" x="4" y="12"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_HmeJoOhHEfG23b_dtWICaQ" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HmeJoehHEfG23b_dtWICaQ" x="4" y="14"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Hmc7jehHEfG23b_dtWICaQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Hmc7juhHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Hmc7j-hHEfG23b_dtWICaQ" points="[25, -5, -166, 31]$[171, -33, -20, 3]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_HmeJouhHEfG23b_dtWICaQ" id="(0.8376623376623377,0.5535714285714286)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_HmeJo-hHEfG23b_dtWICaQ" id="(0.18018018018018017,0.4915254237288135)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_Wnpp0ehHEfG23b_dtWICaQ" type="4001" element="_Em7EwOhGEfG23b_dtWICaQ" source="_9GGXoOhFEfG23b_dtWICaQ" target="_Wngf4OhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_Wnpp1ehHEfG23b_dtWICaQ" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wnpp1uhHEfG23b_dtWICaQ" x="9" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Wnpp1-hHEfG23b_dtWICaQ" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wnpp2OhHEfG23b_dtWICaQ" x="11" y="11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Wnpp2ehHEfG23b_dtWICaQ" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wnpp2uhHEfG23b_dtWICaQ" x="8" y="7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Wnpp0uhHEfG23b_dtWICaQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Wnpp0-hHEfG23b_dtWICaQ" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Wnpp1OhHEfG23b_dtWICaQ" points="[0, 0, 134, 23]$[-129, -23, 5, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Wnpp2-hHEfG23b_dtWICaQ" id="(0.0,0.3625)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Wnpp3OhHEfG23b_dtWICaQ" id="(0.9719101123595506,0.55)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_p2ZR0OsUEfGhaKenmYWxGA" type="4001" element="_p2RWAOsUEfGhaKenmYWxGA" source="_g_yS8OsTEfGhaKenmYWxGA" target="_EByh8OhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_p2ZR1OsUEfGhaKenmYWxGA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_p2ZR1esUEfGhaKenmYWxGA" x="6" y="-11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_p2ZR1usUEfGhaKenmYWxGA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_p2ZR1-sUEfGhaKenmYWxGA" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_p2Z44OsUEfGhaKenmYWxGA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_p2Z44esUEfGhaKenmYWxGA" x="1" y="7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_p2ZR0esUEfGhaKenmYWxGA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_p2ZR0usUEfGhaKenmYWxGA" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_p2ZR0-sUEfGhaKenmYWxGA" points="[0, 0, 10, 36]$[-10, -36, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_p2Z44usUEfGhaKenmYWxGA" id="(0.5414634146341464,0.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_p2Z44-sUEfGhaKenmYWxGA" id="(0.49056603773584906,1.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_WkbkwOvLEfGZtYl2EbiWTg" type="4001" element="_WjnscOvLEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="__gsVUOhGEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_Wkl80OvLEfGZtYl2EbiWTg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wkl80evLEfGZtYl2EbiWTg" y="-12"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Wkmj4OvLEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wkmj4evLEfGZtYl2EbiWTg" x="-1" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_WknK8OvLEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WknK8evLEfGZtYl2EbiWTg" x="-1" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_WkbkwevLEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_WkbkwuvLEfGZtYl2EbiWTg" fontName="Segoe UI" bold="true"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Wkbkw-vLEfGZtYl2EbiWTg" points="[-13, -22, -918, 298]$[907, -320, 2, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MHfPUOvMEfGZtYl2EbiWTg" id="(0.5827814569536424,0.6349206349206349)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WkpAIevLEfGZtYl2EbiWTg" id="(0.0,0.4666666666666667)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_YjU6YOvLEfGZtYl2EbiWTg" type="4001" element="_Yi0kEOvLEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_DhTEAOhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_YjWIgOvLEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YjWIgevLEfGZtYl2EbiWTg" x="-1" y="-12"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_YjWvkOvLEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YjWvkevLEfGZtYl2EbiWTg" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_YjWvkuvLEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YjWvk-vLEfGZtYl2EbiWTg" x="1" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_YjU6YevLEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_YjU6YuvLEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_YjU6Y-vLEfGZtYl2EbiWTg" points="[11, -26, -904, 249]$[917, -275, 2, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MHfPUevMEfGZtYl2EbiWTg" id="(0.5827814569536424,0.6349206349206349)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YjXWoevLEfGZtYl2EbiWTg" id="(0.0,0.5365853658536586)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_rcdHEOvMEfGZtYl2EbiWTg" type="4001" element="_rcKzMOvMEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_g_yS8OsTEfGhaKenmYWxGA">
+          <children xmi:type="notation:Node" xmi:id="_rcduIOvMEfGZtYl2EbiWTg" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rcduIevMEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rceVMOvMEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rceVMevMEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rce8QOvMEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rce8QevMEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_rcdHEevMEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_rcdHEuvMEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_rcdHE-vMEfGZtYl2EbiWTg" points="[0, 0, -833, 135]$[833, -135, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_rce8QuvMEfGZtYl2EbiWTg" id="(1.0,0.5158730158730159)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_rce8Q-vMEfGZtYl2EbiWTg" id="(0.0,0.45454545454545453)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_IplvoOvNEfGZtYl2EbiWTg" type="4001" element="_IpSNoOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_EByh8OhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_IpmWsOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IpmWsevNEfGZtYl2EbiWTg" x="-2" y="-12"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_IpmWsuvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IpmWs-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_IpmWtOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IpmWtevNEfGZtYl2EbiWTg" x="1" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_IplvoevNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_IplvouvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Iplvo-vNEfGZtYl2EbiWTg" points="[5, -19, -927, 199]$[934, -218, 2, 0]"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Ipm9wOvNEfGZtYl2EbiWTg" id="(0.0,0.4782608695652174)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_chtJkOvNEfGZtYl2EbiWTg" type="4001" element="_XLtVQOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_Uf78gOsSEfGhaKenmYWxGA">
+          <children xmi:type="notation:Node" xmi:id="_chtwoOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_chtwoevNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_chtwouvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_chtwo-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_chuXsOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_chuXsevNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_chtJkevNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_chtJkuvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_chtJk-vNEfGZtYl2EbiWTg" points="[-76, 0, -1011, 76]$[871, -72, -64, 4]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_chypIOvNEfGZtYl2EbiWTg" id="(1.0,0.47619047619047616)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_hZuBYOvNEfGZtYl2EbiWTg" type="4001" element="_hZcUkOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_YXKswOsSEfGhaKenmYWxGA">
+          <children xmi:type="notation:Node" xmi:id="_hZuocOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hZuocevNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_hZuocuvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hZuoc-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_hZuodOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hZuodevNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_hZuBYevNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_hZuBYuvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_hZuBY-vNEfGZtYl2EbiWTg" points="[0, 0, -876, 30]$[876, -30, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hZvPgOvNEfGZtYl2EbiWTg" id="(1.0,0.5158730158730159)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_hZvPgevNEfGZtYl2EbiWTg" id="(0.0,0.4909090909090909)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_jgxNcOvNEfGZtYl2EbiWTg" type="4001" element="_jgij8OvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_oe4XMOsSEfGhaKenmYWxGA">
+          <children xmi:type="notation:Node" xmi:id="_jgx0gOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jgx0gevNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_jgx0guvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jgx0g-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_jgx0hOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jgx0hevNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_jgxNcevNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_jgxNcuvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_jgxNc-vNEfGZtYl2EbiWTg" points="[0, 0, -858, -30]$[858, 30, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jgx0huvNEfGZtYl2EbiWTg" id="(1.0,0.47619047619047616)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jgx0h-vNEfGZtYl2EbiWTg" id="(0.0,0.509090909090909)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_olHREOvNEfGZtYl2EbiWTg" type="4001" element="_ok6cwOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_E0iNgOhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_olHRFOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_olHRFevNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_olHRFuvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_olHRF-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_olHRGOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_olHRGevNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_olHREevNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_olHREuvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_olHRE-vNEfGZtYl2EbiWTg" points="[0, 0, -843, -85]$[843, 85, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_olH4IOvNEfGZtYl2EbiWTg" id="(1.0,0.4365079365079365)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_olH4IevNEfGZtYl2EbiWTg" id="(0.0,0.5454545454545454)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_rDZRYOvNEfGZtYl2EbiWTg" type="4001" element="_rDOSQOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_GMZYUOhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_rDZ4cOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rDZ4cevNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rDZ4cuvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rDZ4c-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rDZ4dOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rDZ4devNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_rDZRYevNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_rDZRYuvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_rDZRY-vNEfGZtYl2EbiWTg" points="[0, 0, -847, -130]$[847, 130, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_rDafgOvNEfGZtYl2EbiWTg" id="(1.0,0.47619047619047616)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_rDafgevNEfGZtYl2EbiWTg" id="(0.0,0.5166666666666667)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_tmXkcOvNEfGZtYl2EbiWTg" type="4001" element="_tmKJEOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_GksjkOhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_tmYLgOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tmYLgevNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_tmYLguvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tmYLg-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_tmYLhOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tmYLhevNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_tmXkcevNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_tmXkcuvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tmXkc-vNEfGZtYl2EbiWTg" points="[0, 0, -834, -180]$[834, 180, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tmYLhuvNEfGZtYl2EbiWTg" id="(1.0,0.5158730158730159)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tmYLh-vNEfGZtYl2EbiWTg" id="(0.0,0.5869565217391305)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_wG_HEOvNEfGZtYl2EbiWTg" type="4001" element="_wGySwOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_HELU4OhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_wG_uIOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wG_uIevNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_wG_uIuvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wG_uI-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_wG_uJOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wG_uJevNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_wG_HEevNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_wG_HEuvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_wG_HE-vNEfGZtYl2EbiWTg" points="[0, 0, -849, -235]$[849, 235, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_wHAVMOvNEfGZtYl2EbiWTg" id="(1.0,0.47619047619047616)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_wHAVMevNEfGZtYl2EbiWTg" id="(0.0,0.5714285714285714)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_1Vbh4OvNEfGZtYl2EbiWTg" type="4001" element="_1VOtkOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_Wngf4OhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_1VcI8OvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1VcI8evNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1VcwAOvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1VcwAevNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1VcwAuvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1VcwA-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_1Vbh4evNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_1Vbh4uvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1Vbh4-vNEfGZtYl2EbiWTg" points="[0, 0, -852, -350]$[852, 350, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1VcwBOvNEfGZtYl2EbiWTg" id="(1.0,0.4365079365079365)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1VcwBevNEfGZtYl2EbiWTg" id="(0.0,0.5333333333333333)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_7ZeH8OvNEfGZtYl2EbiWTg" type="4001" element="_7ZShwOvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_HmVmwOhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_7ZevAOvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7ZevAevNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7ZevAuvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7ZevA-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7ZevBOvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7ZevBevNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_7ZeH8evNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_7ZeH8uvNEfGZtYl2EbiWTg" fontName="Segoe UI"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7ZeH8-vNEfGZtYl2EbiWTg" points="[0, 0, -859, -280]$[859, 280, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ZevBuvNEfGZtYl2EbiWTg" id="(1.0,0.5158730158730159)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ZevB-vNEfGZtYl2EbiWTg" id="(0.0,0.48214285714285715)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_-IfS8OvNEfGZtYl2EbiWTg" type="4001" element="_-IU64OvNEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_YeOJ4OhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_-IfS9OvNEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-IfS9evNEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-IfS9uvNEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-IfS9-vNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-IfS-OvNEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-IfS-evNEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_-IfS8evNEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_-IfS8uvNEfGZtYl2EbiWTg" fontName="Segoe UI" bold="true"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_-IfS8-vNEfGZtYl2EbiWTg" points="[0, 0, -843, -440]$[843, 440, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-If6AOvNEfGZtYl2EbiWTg" id="(1.0,0.5158730158730159)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-If6AevNEfGZtYl2EbiWTg" id="(0.0,0.5151515151515151)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_BOVCgOvOEfGZtYl2EbiWTg" type="4001" element="_BOKDYOvOEfGZtYl2EbiWTg" source="_LjAxUOg_EfG23b_dtWICaQ" target="_XrcCEOhHEfG23b_dtWICaQ">
+          <children xmi:type="notation:Node" xmi:id="_BOVpkOvOEfGZtYl2EbiWTg" visible="false" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BOVpkevOEfGZtYl2EbiWTg" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BOVpkuvOEfGZtYl2EbiWTg" visible="false" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BOVpk-vOEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BOVplOvOEfGZtYl2EbiWTg" visible="false" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BOVplevOEfGZtYl2EbiWTg" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_BOVCgevOEfGZtYl2EbiWTg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_BOVCguvOEfGZtYl2EbiWTg" fontName="Segoe UI" bold="true"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BOVCg-vOEfGZtYl2EbiWTg" points="[0, 0, -865, -385]$[865, 385, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BOVpluvOEfGZtYl2EbiWTg" id="(1.0,0.5158730158730159)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BOVpl-vOEfGZtYl2EbiWTg" id="(0.0,0.45)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_KkhQIOg8EfG23b_dtWICaQ" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_Kkh3MOg8EfG23b_dtWICaQ"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_Li8f4Og_EfG23b_dtWICaQ" name="Accomodation Office Staff" outgoingEdges="_WjnscOvLEfGZtYl2EbiWTg _Yi0kEOvLEfGZtYl2EbiWTg _rcKzMOvMEfGZtYl2EbiWTg _IpSNoOvNEfGZtYl2EbiWTg _XLtVQOvNEfGZtYl2EbiWTg _hZcUkOvNEfGZtYl2EbiWTg _jgij8OvNEfGZtYl2EbiWTg _ok6cwOvNEfGZtYl2EbiWTg _rDOSQOvNEfGZtYl2EbiWTg _tmKJEOvNEfGZtYl2EbiWTg _wGySwOvNEfGZtYl2EbiWTg _1VOtkOvNEfGZtYl2EbiWTg _7ZShwOvNEfGZtYl2EbiWTg _-IU64OvNEfGZtYl2EbiWTg _BOKDYOvOEfGZtYl2EbiWTg" incomingEdges="_aPLOUOhAEfG23b_dtWICaQ" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:Actor" href="UniDorm_Accommodation_Office.uml#_Li7RwOg_EfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Actor" href="UniDorm_Accommodation_Office.uml#_Li7RwOg_EfG23b_dtWICaQ"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_Li9G8Og_EfG23b_dtWICaQ" labelSize="9" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/Actor.svg">
+        <customFeatures>labelFormat</customFeatures>
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_3VXE4OhBEfG23b_dtWICaQ" name="University Student Information System (SIS)" outgoingEdges="_F3yzkOhCEfG23b_dtWICaQ" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:Actor" href="UniDorm_Accommodation_Office.uml#_3VV2wOhBEfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Actor" href="UniDorm_Accommodation_Office.uml#_3VV2wOhBEfG23b_dtWICaQ"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_3VYTAOhBEfG23b_dtWICaQ" labelSize="9" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/Actor.svg">
+        <customFeatures>labelFormat</customFeatures>
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_tbzpAOhFEfG23b_dtWICaQ" name="University Finance System" incomingEdges="_1RsnMOhFEfG23b_dtWICaQ" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:Actor" href="UniDorm_Accommodation_Office.uml#_tbxMwOhFEfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Actor" href="UniDorm_Accommodation_Office.uml#_tbxMwOhFEfG23b_dtWICaQ"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_tb03IOhFEfG23b_dtWICaQ" labelSize="9" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/Actor.svg">
+        <customFeatures>labelFormat</customFeatures>
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_9F90wOhFEfG23b_dtWICaQ" name="Tenancy Deposite Protection Scheme" outgoingEdges="_Em7EwOhGEfG23b_dtWICaQ" width="-1" height="-1" resizeKind="NSEW">
+      <target xmi:type="uml:Actor" href="UniDorm_Accommodation_Office.uml#_9F8moOhFEfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Actor" href="UniDorm_Accommodation_Office.uml#_9F8moOhFEfG23b_dtWICaQ"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_9F-b0OhFEfG23b_dtWICaQ" labelSize="9" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/Actor.svg">
+        <customFeatures>labelFormat</customFeatures>
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_Actor']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_aPLOUOhAEfG23b_dtWICaQ" sourceNode="_NowyUOg-EfG23b_dtWICaQ" targetNode="_Li8f4Og_EfG23b_dtWICaQ" beginLabel="+ set application rules and quates 1" endLabel="+ accomodation office staff 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_aPFHsOhAEfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_aPFHsOhAEfG23b_dtWICaQ"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_zvY5MOhAEfG23b_dtWICaQ">
+        <hiddenLabels>6002</hiddenLabels>
+        <hiddenLabels>6003</hiddenLabels>
+      </graphicalFilters>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_aPL1YOhAEfG23b_dtWICaQ" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_aPL1YehAEfG23b_dtWICaQ" labelSize="9" showIcon="false">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </beginLabelStyle>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_aPL1Y-hAEfG23b_dtWICaQ" labelSize="9">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </centerLabelStyle>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_aPL1YuhAEfG23b_dtWICaQ" labelSize="9" showIcon="false">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_F3yzkOhCEfG23b_dtWICaQ" sourceNode="_3VXE4OhBEfG23b_dtWICaQ" targetNode="_ZTFkEOhBEfG23b_dtWICaQ" beginLabel="+ university student information system (sis) 1" endLabel="+ process and verify accommodation applications 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_F3ss8OhCEfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_F3ss8OhCEfG23b_dtWICaQ"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_IHUmMOhCEfG23b_dtWICaQ">
+        <hiddenLabels>6003</hiddenLabels>
+        <hiddenLabels>6002</hiddenLabels>
+      </graphicalFilters>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_F3yzkehCEfG23b_dtWICaQ" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_F3yzkuhCEfG23b_dtWICaQ" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_F3yzlOhCEfG23b_dtWICaQ" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_F3yzk-hCEfG23b_dtWICaQ" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1RsnMOhFEfG23b_dtWICaQ" sourceNode="_XZNxAOhEEfG23b_dtWICaQ" targetNode="_tbzpAOhFEfG23b_dtWICaQ" beginLabel="+ manage rent invoices and reconcile payment 1" endLabel="+ university finance system 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_1RkrYOhFEfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_1RkrYOhFEfG23b_dtWICaQ"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_2557IOhFEfG23b_dtWICaQ">
+        <hiddenLabels>6003</hiddenLabels>
+        <hiddenLabels>6002</hiddenLabels>
+      </graphicalFilters>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_1RtOQOhFEfG23b_dtWICaQ" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_1RtOQehFEfG23b_dtWICaQ" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_1RtOQ-hFEfG23b_dtWICaQ" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_1RtOQuhFEfG23b_dtWICaQ" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Em7EwOhGEfG23b_dtWICaQ" sourceNode="_9F90wOhFEfG23b_dtWICaQ" targetNode="_sX-C4OhEEfG23b_dtWICaQ" beginLabel="+ tenancy deposite protection scheme 1" endLabel="+ manage deposit returns 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_EmzI8OhGEfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_EmzI8OhGEfG23b_dtWICaQ"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_FpEeQOhGEfG23b_dtWICaQ">
+        <hiddenLabels>6002</hiddenLabels>
+        <hiddenLabels>6003</hiddenLabels>
+      </graphicalFilters>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Em7r0OhGEfG23b_dtWICaQ" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_Em7r0ehGEfG23b_dtWICaQ" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Em7r0-hGEfG23b_dtWICaQ" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_Em7r0uhGEfG23b_dtWICaQ" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_qym8sOhGEfG23b_dtWICaQ" name="CUniDorm Accommodation Office Subsystem" childrenPresentation="VerticalStack">
+      <target xmi:type="uml:Class" href="UniDorm_Accommodation_Office.uml#_qyYTMOhGEfG23b_dtWICaQ"/>
+      <semanticElements xmi:type="uml:Class" href="UniDorm_Accommodation_Office.uml#_qyYTMOhGEfG23b_dtWICaQ"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_qyx70OhGEfG23b_dtWICaQ" labelSize="9" borderSize="1" borderSizeComputationExpression="1" foregroundColor="195,215,221">
+        <customFeatures>labelFormat</customFeatures>
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@containerMappings[name='UCD_Class']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@containerMappings[name='UCD_Class']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_qy7s0OhGEfG23b_dtWICaQ" name="use cases">
+        <target xmi:type="uml:Class" href="UniDorm_Accommodation_Office.uml#_qyYTMOhGEfG23b_dtWICaQ"/>
+        <semanticElements xmi:type="uml:Class" href="UniDorm_Accommodation_Office.uml#_qyYTMOhGEfG23b_dtWICaQ"/>
+        <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_qy9iAOhGEfG23b_dtWICaQ"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_qy8T4OhGEfG23b_dtWICaQ" labelSize="9" showIcon="false" borderSize="1" borderSizeComputationExpression="1" hideLabelByDefault="true" foregroundColor="195,215,221">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@containerMappings[name='UCD_Class']/@subContainerMappings[name='UCD_ClassUseCasesCompartment']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@containerMappings[name='UCD_Class']/@subContainerMappings[name='UCD_ClassUseCasesCompartment']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_NowyUOg-EfG23b_dtWICaQ" name="Set Application Rules and Quates" outgoingEdges="_aPLOUOhAEfG23b_dtWICaQ" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_NowLQOg-EfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_NowLQOg-EfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_NoxZYOg-EfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_ZTFkEOhBEfG23b_dtWICaQ" name="Process and Verify Accommodation Applications" incomingEdges="_F3yzkOhCEfG23b_dtWICaQ _WjnscOvLEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_ZTCgwOhBEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_ZTCgwOhBEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_ZTGyMOhBEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_UA2Y8OhCEfG23b_dtWICaQ" name="Manage Room Transfers" incomingEdges="_Yi0kEOvLEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_UA0jwOhCEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_UA0jwOhCEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_UA3AAOhCEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_j5zOoOhCEfG23b_dtWICaQ" name="Allocate Rooms and Match Flatmate" incomingEdges="_p2RWAOsUEfGhaKenmYWxGA _IpSNoOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_j5yAgOhCEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_j5yAgOhCEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_j5z1sOhCEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_KXrCwOhDEfG23b_dtWICaQ" name="Review Incidents and Manage Escalation" incomingEdges="_ok6cwOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_KXp0oOhDEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_KXp0oOhDEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_KXsQ4OhDEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_XxzsoOhDEfG23b_dtWICaQ" name="Manage Estate Maintenamce and Room Turnaround" incomingEdges="_rDOSQOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_Xxx3cOhDEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_Xxx3cOhDEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_Xx06wOhDEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="___eqcOhDEfG23b_dtWICaQ" name="Manage Safety Compliance and Expiry Alerts" incomingEdges="_tmKJEOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#___dcUOhDEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#___dcUOhDEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="___fRgOhDEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_IMZBgOhEEfG23b_dtWICaQ" name="Manage Warden Recods and Duty Rotas" incomingEdges="_wGySwOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_IMYacOhEEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_IMYacOhEEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_IMZokOhEEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_XZNxAOhEEfG23b_dtWICaQ" name="Manage Rent Invoices and Reconcile Payment" outgoingEdges="_1RsnMOhFEfG23b_dtWICaQ" incomingEdges="_7ZShwOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_XZMi4OhEEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_XZMi4OhEEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_XZOYEOhEEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_sX-C4OhEEfG23b_dtWICaQ" name="Manage Deposit Returns" incomingEdges="_Em7EwOhGEfG23b_dtWICaQ _1VOtkOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_sX80wOhEEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_sX80wOhEEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_sX_RAOhEEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_kr9ZcOhEEfG23b_dtWICaQ" name="Review Damage Charges" incomingEdges="_BOKDYOvOEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_kr7kQOhEEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_kr7kQOhEEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kr-AgOhEEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_xFjMUOhEEfG23b_dtWICaQ" name="View Occupancy, Utility and Maintenance Reports" incomingEdges="_-IU64OvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_xFh-MOhEEfG23b_dtWICaQ"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_xFh-MOhEEfG23b_dtWICaQ"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_xFjzYOhEEfG23b_dtWICaQ" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_AYGEgOsSEfGhaKenmYWxGA" name="Manage Room Inventory" incomingEdges="_XLtVQOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_AX-vwOsSEfGhaKenmYWxGA"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_AX-vwOsSEfGhaKenmYWxGA"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_AYGrkOsSEfGhaKenmYWxGA" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_VQhr8OsSEfGhaKenmYWxGA" name="Manage Room Pricing" incomingEdges="_hZcUkOvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_VQgd0OsSEfGhaKenmYWxGA"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_VQgd0OsSEfGhaKenmYWxGA"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_VQiTAOsSEfGhaKenmYWxGA" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_dVCU8OsSEfGhaKenmYWxGA" name="Manage Tenancy Agreements" incomingEdges="_jgij8OvNEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_dVBG0OsSEfGhaKenmYWxGA"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_dVBG0OsSEfGhaKenmYWxGA"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_dVCU8esSEfGhaKenmYWxGA" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_Yvl-YOsTEfGhaKenmYWxGA" name="Manually Override Room Allocation" outgoingEdges="_p2RWAOsUEfGhaKenmYWxGA" incomingEdges="_rcKzMOvMEfGZtYl2EbiWTg" width="-1" height="-1" resizeKind="NSEW">
+          <target xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_YvlXUOsTEfGhaKenmYWxGA"/>
+          <semanticElements xmi:type="uml:UseCase" href="UniDorm_Accommodation_Office.uml#_YvlXUOsTEfGhaKenmYWxGA"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_YvmlcOsTEfGhaKenmYWxGA" labelSize="9" labelPosition="node" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.usecase/icons/UseCase.svg">
+            <customFeatures>labelFormat</customFeatures>
+            <labelFormat>bold</labelFormat>
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@nodeMappings[name='UCD_UseCase']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_p2RWAOsUEfGhaKenmYWxGA" name="«extend»" sourceNode="_Yvl-YOsTEfGhaKenmYWxGA" targetNode="_j5zOoOhCEfG23b_dtWICaQ">
+      <target xmi:type="uml:Extend" href="UniDorm_Accommodation_Office.uml#_p2Pg0OsUEfGhaKenmYWxGA"/>
+      <semanticElements xmi:type="uml:Extend" href="UniDorm_Accommodation_Office.uml#_p2Pg0OsUEfGhaKenmYWxGA"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_p2R9EOsUEfGhaKenmYWxGA" lineStyle="dash" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Extend']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_p2R9EesUEfGhaKenmYWxGA" labelSize="9"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Extend']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_WjnscOvLEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_ZTFkEOhBEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ process and verify accommodation applications 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_WjNcwOvLEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_WjNcwOvLEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_Uz0tUOvMEfGZtYl2EbiWTg">
+        <hiddenLabels>6002</hiddenLabels>
+        <hiddenLabels>6003</hiddenLabels>
+      </graphicalFilters>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_WjphoOvLEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_WjphoevLEfGZtYl2EbiWTg" labelSize="9" showIcon="false">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </beginLabelStyle>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Wjpho-vLEfGZtYl2EbiWTg" labelSize="9">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </centerLabelStyle>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_WjphouvLEfGZtYl2EbiWTg" labelSize="9" showIcon="false">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Yi0kEOvLEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_UA2Y8OhCEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ manage room transfers 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_Yit2YOvLEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_Yit2YOvLEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_e6gCYOvMEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Yi1LIOvLEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_Yi1LIevLEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Yi1LI-vLEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_Yi1LIuvLEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_rcKzMOvMEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_Yvl-YOsTEfGhaKenmYWxGA" beginLabel="+ accomodation office staff 1" endLabel="+ manually override room allocation 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_rcDecOvMEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_rcDecOvMEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_sqdLQOvMEfGZtYl2EbiWTg">
+        <hiddenLabels>6003</hiddenLabels>
+        <hiddenLabels>6002</hiddenLabels>
+      </graphicalFilters>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_rcMBUOvMEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_rcMBUevMEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_rcMBU-vMEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_rcMBUuvMEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_IpSNoOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_j5zOoOhCEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ allocate rooms and match flatmate 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_IpMHAOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_IpMHAOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_RcrgcOvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_IpS0sOvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_IpS0sevNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_IpS0s-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_IpS0suvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_XLtVQOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_AYGEgOsSEfGhaKenmYWxGA" beginLabel="+ accomodation office staff 1" endLabel="+ manually override room allocation 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_XLnOoOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_XLnOoOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_NOu5UOvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_XLt8UOvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_XLt8UevNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_XLt8U-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_XLt8UuvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_hZcUkOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_VQhr8OsSEfGhaKenmYWxGA" beginLabel="+ accomodation office staff 1" endLabel="+ manage room pricing 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_hZYqMOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_hZYqMOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_Db5GQOvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_hZc7oOvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_hZc7oevNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_hZc7o-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_hZc7ouvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_jgij8OvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_dVCU8OsSEfGhaKenmYWxGA" beginLabel="+ accomodation office staff 1" endLabel="+ manage tenancy agreements 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_jgeSgOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_jgeSgOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_ETDXwOvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_jgjLAOvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_jgjLAevNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_jgjLA-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_jgjLAuvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ok6cwOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_KXrCwOhDEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ review incidents and manage escalation 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_ok2LUOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_ok2LUOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_FQQm4OvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ok6cwevNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_ok6cwuvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ok6cxOvNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_ok6cw-vNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_rDOSQOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_XxzsoOhDEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ manage estate maintenamce and room turnaround 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_rDILoOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_rDILoOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_F6R0QOvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_rDO5UOvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_rDO5UevNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_rDO5U-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_rDO5UuvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_tmKJEOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="___eqcOhDEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ manage safety compliance and expiry alerts 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_tmEpgOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_tmEpgOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_HEEt4OvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_tmKwIOvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_tmKwIevNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_tmKwI-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_tmKwIuvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_wGySwOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_IMZBgOhEEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ manage warden recods and duty rotas 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_wGrlEOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_wGrlEOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_IMBNYOvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_wGy50OvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_wGy50evNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_wGy50-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_wGy50uvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1VOtkOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_sX-C4OhEEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ manage deposit returns 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_1VJ1EOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_1VJ1EOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_KZYc0OvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_1VPUoOvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_1VPUoevNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_1VPUo-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_1VPUouvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7ZShwOvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_XZNxAOhEEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ manage rent invoices and reconcile payment 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_7ZOQUOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_7ZOQUOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_JhTlUOvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7ZTI0OvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_7ZTI0evNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_7ZTI0-vNEfGZtYl2EbiWTg" labelSize="9"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_7ZTI0uvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-IU64OvNEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_xFjMUOhEEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ view occupancy, utility and maintenance reports 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_-IRQgOvNEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_-IRQgOvNEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_MiZ-0OvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-IVh8OvNEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_-IVh8evNEfGZtYl2EbiWTg" labelSize="9" showIcon="false">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </beginLabelStyle>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-IVh8-vNEfGZtYl2EbiWTg" labelSize="9">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </centerLabelStyle>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_-IVh8uvNEfGZtYl2EbiWTg" labelSize="9" showIcon="false">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_BOKDYOvOEfGZtYl2EbiWTg" sourceNode="_Li8f4Og_EfG23b_dtWICaQ" targetNode="_kr9ZcOhEEfG23b_dtWICaQ" beginLabel="+ accomodation office staff 1" endLabel="+ review damage charges 1">
+      <target xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_BOGZAOvOEfGZtYl2EbiWTg"/>
+      <semanticElements xmi:type="uml:Association" href="UniDorm_Accommodation_Office.uml#_BOGZAOvOEfGZtYl2EbiWTg"/>
+      <graphicalFilters xmi:type="diagram:HideLabelFilter" uid="_L4Sq0OvOEfGZtYl2EbiWTg"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_BOKqcOvOEfGZtYl2EbiWTg" targetArrow="NoDecoration" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_BOKqcevOEfGZtYl2EbiWTg" labelSize="9" showIcon="false">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </beginLabelStyle>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_BOKqc-vOEfGZtYl2EbiWTg" labelSize="9">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </centerLabelStyle>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_BOKqcuvOEfGZtYl2EbiWTg" labelSize="9" showIcon="false">
+          <customFeatures>labelFormat</customFeatures>
+          <labelFormat>bold</labelFormat>
+        </endLabelStyle>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer/@edgeMappings[name='UCD_Association']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_Ki-YAOg8EfG23b_dtWICaQ"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@defaultLayer"/>
+    <activatedLayers xmi:type="description_1:AdditionalLayer" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']/@ownedRepresentations[name='UseCaseDiagram']/@additionalLayers[name='AppliedStereotypeLayer']"/>
+    <target xmi:type="uml:Model" href="UniDorm_Accommodation_Office.uml#_ozYLQMG3EfGJGtPgpl5Zew"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>
