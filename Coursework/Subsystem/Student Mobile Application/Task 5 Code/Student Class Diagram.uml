@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_DY6VwO8mEfGWDaZj72ZEbw" name="Student Activity Diagram">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_DcjfoO8mEfGWDaZj72ZEbw">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_9R-6IO8tEfGWDaZj72ZEbw" name="FacilityBooking">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_TaN8kO8uEfGWDaZj72ZEbw" name=" listSlots">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_c7zyIO8vEfGWDaZj72ZEbw" name="facilityId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_1URKwO8vEfGWDaZj72ZEbw" name="date">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_ofHAwO8wEfGWDaZj72ZEbw" name="" type="_ajdlQO8wEfGWDaZj72ZEbw" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_0mXtgO8wEfGWDaZj72ZEbw" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_0mZisO8wEfGWDaZj72ZEbw" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_kQJX4O8uEfGWDaZj72ZEbw" name="reserveSlot">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_O1nooO8xEfGWDaZj72ZEbw" name="slotId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_UCyREO8xEfGWDaZj72ZEbw" name="" type="_Irj6IO8xEfGWDaZj72ZEbw" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_ZB7EkO8xEfGWDaZj72ZEbw" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_ZB7Eke8xEfGWDaZj72ZEbw" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_ajdlQO8wEfGWDaZj72ZEbw" name="FacilitySlot">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_RhH9oO_WEfGQOJyIywsF6Q" name="slotId" isReadOnly="true">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_tUNDAO_WEfGQOJyIywsF6Q" name="facilityId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_6WB6kO_WEfGQOJyIywsF6Q" name="date" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_A8n0EO_XEfGQOJyIywsF6Q" name="timeWindow" type="_ZnGbsO_VEfGQOJyIywsF6Q" isReadOnly="true"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_M2ZdcO_iEfGQOJyIywsF6Q" name="" type="_Irj6IO8xEfGWDaZj72ZEbw" association="_M2C4IO_iEfGQOJyIywsF6Q">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_M2arkO_iEfGQOJyIywsF6Q"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_M2bSoO_iEfGQOJyIywsF6Q" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_M-RoEO_XEfGQOJyIywsF6Q" name="isAvailable ">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_S190MO_XEfGQOJyIywsF6Q" name="" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_aVpR0O_XEfGQOJyIywsF6Q" name="reserveFor">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_dShSoO_XEfGQOJyIywsF6Q" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_hSiLcO_XEfGQOJyIywsF6Q" name="" type="_Irj6IO8xEfGWDaZj72ZEbw" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_lmmBoO_XEfGQOJyIywsF6Q" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_lmmosO_XEfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Irj6IO8xEfGWDaZj72ZEbw" name="Booking">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wpg8gO_XEfGQOJyIywsF6Q" name="bookingId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_5bjZ4O_XEfGQOJyIywsF6Q" name="studentId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="__BXL0O_XEfGQOJyIywsF6Q" name="Booking">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_B3lLAO_YEfGQOJyIywsF6Q" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_TWh84O_SEfGQOJyIywsF6Q" name="FacilityBookingService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_oytxoO_SEfGQOJyIywsF6Q" name="authenticatedStudentId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Y7yRAu_ZEfGQOJyIywsF6Q" name="schedule" visibility="private" type="_TsXC8O_SEfGQOJyIywsF6Q" association="_Y7xC4O_ZEfGQOJyIywsF6Q"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_NNM_cO_YEfGQOJyIywsF6Q" client="_TWh84O_SEfGQOJyIywsF6Q" supplier="_9R-6IO8tEfGWDaZj72ZEbw" contract="_9R-6IO8tEfGWDaZj72ZEbw"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_8L83MO_SEfGQOJyIywsF6Q" name="FacilityBookingService">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_EBnL4O_TEfGQOJyIywsF6Q" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_IH2BcO_TEfGQOJyIywsF6Q" name="schedule" type="_TsXC8O_SEfGQOJyIywsF6Q"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_biGasO_TEfGQOJyIywsF6Q" name="listSlots">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_etlfQO_TEfGQOJyIywsF6Q" name="facilityId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_jKVXYO_TEfGQOJyIywsF6Q" name="date">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_mExvQO_TEfGQOJyIywsF6Q" name="return" type="_ajdlQO8wEfGWDaZj72ZEbw" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_qqTv8O_TEfGQOJyIywsF6Q" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_qqTv8e_TEfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_vpeYoO_TEfGQOJyIywsF6Q" name="reserveSlot">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_1lK7AO_TEfGQOJyIywsF6Q" name="slotId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_5OHXoO_TEfGQOJyIywsF6Q" name="return" type="_Irj6IO8xEfGWDaZj72ZEbw" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_5_FsUO_5EfGQOJyIywsF6Q" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_5_PdUO_5EfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_TsXC8O_SEfGQOJyIywsF6Q" name="SlotSchedule">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_n_ENge_aEfGQOJyIywsF6Q" name="" type="_ajdlQO8wEfGWDaZj72ZEbw" aggregation="composite" association="_n-x5oO_aEfGQOJyIywsF6Q">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sGG7YO_aEfGQOJyIywsF6Q" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sGHicO_aEfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_tSh58O_UEfGQOJyIywsF6Q" name="findAvailableSlots">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_yZ3nMO_UEfGQOJyIywsF6Q" name="facilityId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_1_Ah4O_UEfGQOJyIywsF6Q" name="date">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_47aooO_UEfGQOJyIywsF6Q" name="" type="_ajdlQO8wEfGWDaZj72ZEbw" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_9HWdkO_UEfGQOJyIywsF6Q" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_9HXEoO_UEfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="*"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_IypAAO_VEfGQOJyIywsF6Q" name="findSlotById">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_MBpSoO_VEfGQOJyIywsF6Q" name="slotId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_QAz24O_VEfGQOJyIywsF6Q" name="" type="_ajdlQO8wEfGWDaZj72ZEbw" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="__fG_UO_5EfGQOJyIywsF6Q" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="__fNtAO_5EfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_ZnGbsO_VEfGQOJyIywsF6Q" name="TimeRange">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_i7jpoO_VEfGQOJyIywsF6Q" name="startTime">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_v4h2YO_VEfGQOJyIywsF6Q" name="endTime">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Y7xC4O_ZEfGQOJyIywsF6Q" visibility="public" memberEnd="_Y7yRAu_ZEfGQOJyIywsF6Q _Y7zfIO_ZEfGQOJyIywsF6Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Y7yRAO_ZEfGQOJyIywsF6Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Y7yRAe_ZEfGQOJyIywsF6Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Y7zfIO_ZEfGQOJyIywsF6Q" name="" type="_TWh84O_SEfGQOJyIywsF6Q" association="_Y7xC4O_ZEfGQOJyIywsF6Q">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LG98oO_hEfGQOJyIywsF6Q" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LG_x0O_hEfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_n-x5oO_aEfGQOJyIywsF6Q" memberEnd="_n_ENge_aEfGQOJyIywsF6Q _n_GpwO_aEfGQOJyIywsF6Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_n_DmcO_aEfGQOJyIywsF6Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_n_ENgO_aEfGQOJyIywsF6Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_n_GpwO_aEfGQOJyIywsF6Q" name="" type="_TsXC8O_SEfGQOJyIywsF6Q" association="_n-x5oO_aEfGQOJyIywsF6Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_94szQO_aEfGQOJyIywsF6Q" memberEnd="_94vPge_aEfGQOJyIywsF6Q _94v2kO_aEfGQOJyIywsF6Q" navigableOwnedEnd="_94vPge_aEfGQOJyIywsF6Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_94uocO_aEfGQOJyIywsF6Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_94vPgO_aEfGQOJyIywsF6Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_94vPge_aEfGQOJyIywsF6Q" name="" type="_Irj6IO8xEfGWDaZj72ZEbw" association="_94szQO_aEfGQOJyIywsF6Q">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_IZc1MO_bEfGQOJyIywsF6Q" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_IZdcQO_bEfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_94v2kO_aEfGQOJyIywsF6Q" name="" type="_ajdlQO8wEfGWDaZj72ZEbw" association="_94szQO_aEfGQOJyIywsF6Q"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_M2C4IO_iEfGQOJyIywsF6Q" memberEnd="_M2ZdcO_iEfGQOJyIywsF6Q _M2bSoe_iEfGQOJyIywsF6Q">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_M2XoQO_iEfGQOJyIywsF6Q" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_M2XoQe_iEfGQOJyIywsF6Q" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_M2bSoe_iEfGQOJyIywsF6Q" name="" type="_ajdlQO8wEfGWDaZj72ZEbw" association="_M2C4IO_iEfGQOJyIywsF6Q">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_hIC8QO_jEfGQOJyIywsF6Q" name="LiteralInteger1" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_hIEKYO_jEfGQOJyIywsF6Q" name="LiteralUnlimitedNatural1" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+</uml:Model>
