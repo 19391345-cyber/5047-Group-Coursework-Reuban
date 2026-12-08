@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_model" name="WardenMaintenance">
+  <packagedElement xmi:type="uml:Class" xmi:id="_svc" name="MaintenanceService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_svc_a0" name="activeTickets" visibility="private" type="_ticket">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_svc_a0_lower"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_svc_a0_upper" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_PF9IwfD0EfGgT_-SMoWvZA" name="maintenanceticket" type="_ticket" aggregation="composite" association="_PF7TkPD0EfGgT_-SMoWvZA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_PF9IwvD0EfGgT_-SMoWvZA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_PF9v0PD0EfGgT_-SMoWvZA" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_svc_o0" name="receiveTicket(t: Ticket): MaintenanceTicket" visibility="public"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_svc_o1" name="prioritiseTicket(id): Priority" visibility="public"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_svc_o2" name="claimTicket(id, wardenId): void" visibility="public"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_svc_o3" name="onSiteResolution(id, notes): void" visibility="public"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_svc_o4" name="escalate(id, type, emergency): ContractorCallout" visibility="public"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_svc_o5" name="closeTicket(id): void" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_ticket" name="MaintenanceTicket">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a0" name="ticketId" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a1" name="description" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a2" name="category" visibility="private" type="_type_Category"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a3" name="priority" visibility="private" type="_type_Priority"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a4" name="status" visibility="private" type="_type_Status"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a5" name="residentId" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a7" name="claimedBy" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a8" name="resolutionNotes" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a9" name="createdAt" visibility="private" type="_type_DateTime"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ticket_a10" name="closedAt" visibility="private" type="_type_DateTime"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CoC2kPD0EfGgT_-SMoWvZA" name="proofofrepair" type="_proof" aggregation="composite" association="_Cn5soPD0EfGgT_-SMoWvZA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_CoEEsPD0EfGgT_-SMoWvZA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_CoErwPD0EfGgT_-SMoWvZA" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_LzX9svD0EfGgT_-SMoWvZA" name="sparepartusage" type="_part" aggregation="composite" association="_LzWIgPD0EfGgT_-SMoWvZA">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_LzYkwPD0EfGgT_-SMoWvZA"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LzYkwfD0EfGgT_-SMoWvZA" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ticket_o0" name="updateStatus(s: Status): void" visibility="public"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ticket_o1" name="givePriority(p): void" visibility="public"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ticket_o2" name="resolutionNotes(notes): void" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_triage" name="Result-Triage">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_triage_a0" name="CategorySuggested" visibility="private" type="_type_Category"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_triage_a1" name="urgency" visibility="private" type="_type_Priority"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_triage_a2" name="PartsRecommended" visibility="private" type="_type_String">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_triage_a2_lower"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_triage_a2_upper" value="*"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_triage_o0" name="apply(t: MaintenanceTicket): void" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_proof" name="ProofOfRepair">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_proof_a0" name="photoID" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_proof_a1" name="RepairImage" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_proof_a2" name="timestamp" visibility="private" type="_type_DateTime"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_proof_o0" name="capture(): void" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_part" name="SparePartUsage">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_part_a0" name="partID" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_part_a2" name="quantityUsed" visibility="private" type="_type_Integer"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_part_a3" name="PartReorder" visibility="private" type="_type_Boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_part_o0" name="decrementStock(): void" visibility="public"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_part_o1" name="flagReorder(): void" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_callout" name="ContractorCallout">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_callout_a0" name="calloutID" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_callout_a1" name="typeofContractor" visibility="private" type="_type_String"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_callout_a2" name="isEmergency" visibility="private" type="_type_Boolean"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_callout_a3" name="requestedAt" visibility="private" type="_type_DateTime"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_callout_o0" name="dispatch(): void" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_e_ticket_triage" name="classifiedBy" memberEnd="_e_ticket_triage_e1 _e_ticket_triage_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_e_ticket_triage_e1" type="_triage" association="_e_ticket_triage">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_e_ticket_triage_e1_lower"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_e_ticket_triage_e1_upper" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_e_ticket_triage_e2" type="_ticket" association="_e_ticket_triage">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_e_ticket_triage_e2_lower" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_e_ticket_triage_e2_upper" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_e_ticket_callout" name="escalatedTo" memberEnd="_e_ticket_callout_e1 _e_ticket_callout_e2">
+    <ownedEnd xmi:type="uml:Property" xmi:id="_e_ticket_callout_e1" type="_callout" association="_e_ticket_callout">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_e_ticket_callout_e1_lower"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_e_ticket_callout_e1_upper" value="1"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_e_ticket_callout_e2" type="_ticket" association="_e_ticket_callout">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_e_ticket_callout_e2_lower" value="1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_e_ticket_callout_e2_upper" value="1"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_type_String" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_type_Boolean" name="boolean"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_type_Integer" name="int"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_type_void" name="void"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_type_DateTime" name="DateTime"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_type_URI" name="URI"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_type_Category" name="Category"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_type_Priority" name="Priority"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_type_Status" name="Status"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_type_TicketData" name="TicketData"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Cn5soPD0EfGgT_-SMoWvZA" memberEnd="_CoC2kPD0EfGgT_-SMoWvZA _CoFS0PD0EfGgT_-SMoWvZA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cn-lIPD0EfGgT_-SMoWvZA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Cn_MMPD0EfGgT_-SMoWvZA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_CoFS0PD0EfGgT_-SMoWvZA" name="maintenanceticket" type="_ticket" association="_Cn5soPD0EfGgT_-SMoWvZA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_LzWIgPD0EfGgT_-SMoWvZA" memberEnd="_LzX9svD0EfGgT_-SMoWvZA _LzYkwvD0EfGgT_-SMoWvZA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_LzX9sPD0EfGgT_-SMoWvZA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_LzX9sfD0EfGgT_-SMoWvZA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_LzYkwvD0EfGgT_-SMoWvZA" name="maintenanceticket" type="_ticket" association="_LzWIgPD0EfGgT_-SMoWvZA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_PF7TkPD0EfGgT_-SMoWvZA" memberEnd="_PF9IwfD0EfGgT_-SMoWvZA _PF9v0fD0EfGgT_-SMoWvZA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_PF8hsPD0EfGgT_-SMoWvZA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_PF9IwPD0EfGgT_-SMoWvZA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_PF9v0fD0EfGgT_-SMoWvZA" name="maintenanceservice" type="_svc" association="_PF7TkPD0EfGgT_-SMoWvZA"/>
+  </packagedElement>
+</uml:Model>

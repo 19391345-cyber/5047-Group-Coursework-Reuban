@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_diag" type="PapyrusUMLClassDiagram" name="MaintenanceServiceClass" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_svc_shape" type="Class_Shape" fontName="Segoe UI">
+    <children xmi:type="notation:DecorationNode" xmi:id="_svc_name" type="Class_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_svc_attrcmp" type="Class_AttributeCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_d8b20ad028024a53a4b2ad9eb1350df3" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_svc_a0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_175b4c35c4f44f17a96f142b0f87a49f"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_svc_attrcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_svc_attrcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_svc_attrcmp_fs"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_svc_opcmp" type="Class_OperationCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_68989e860c844b36a93765796dec6ae2" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_4c3e116a2cdd48bb8f909d86787f5b11"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_d528ee9fc95844f0b1bf3c1f3e1f58c3" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o1"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_0846327c960540339ec606059ee8318c"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_ffaa80e3316d4b2bb1dddc3082c44b72" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o2"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_87ed00fa5eff494eaed95c81aa03694e"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_b9966e06d83242a0bea4a9a765b2d6f5" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o3"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_acbd2c07e84b4cee9e557807f6cc77f6"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_3a0f672fad154404be730649b6d37208" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o4"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_7d53e65a16dd4c108397aab10141ead6"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_4b3bce27a85e43aaa463a24b8fbe0f5e" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o5"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_023b0837003348d59f84f3775474dd66"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_svc_opcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_svc_opcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_svc_opcmp_fs"/>
+    </children>
+    <element xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_svc"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_svc_bnd" x="440" y="40" width="320" height="150"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_ticket_shape" type="Class_Shape" fontName="Segoe UI">
+    <children xmi:type="notation:DecorationNode" xmi:id="_ticket_name" type="Class_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_ticket_attrcmp" type="Class_AttributeCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_12135f847381488a822f3f2fa6820ba4" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b984a93faa604c36970307cb14882f42"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_7f7189441ada41dd92aaaa967e56f44e" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a1"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_d94b3c39ecd745b9ba165d0cfebb7ce4"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_49ab12f05677470a818abc764553d1a3" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a2"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_0c962e33246443709c14d9d717f5c172"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_6e38064d5ecc4173a198c46e26dd0657" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a3"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_985ff6e596de4b859806fa91c27750d5"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_f2f59a699ead43f5aa5d0b2685848fbe" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a4"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_f516773df23d40068c7e0bebd02fba33"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_018d359118a34801927b5ac4141195b9" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a5"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_10d0110b21344f3ca077679ceeb4a6e3"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_412ca35555fe469685893b06c0975880" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a7"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_02f7b26b27614eeba12ac125df79e2f2"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_d3cc1e8ad23941d8b99f8f500990defd" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a8"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_3345bb80844d428d914ac5d04a3d7110"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_f34e6c3ce31746bda63d8be9b7346c06" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a9"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_7c49a1560d084c96a0d2ae73c710aec7"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_f3b6262ecb204b249f71ed72a7608577" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_ticket_a10"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_49274b73380d43d685f9e091bfdd3dd1"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_ticket_attrcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_ticket_attrcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_ticket_attrcmp_fs"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_ticket_opcmp" type="Class_OperationCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_b20223bfaf714673a1d687380a08a15a" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_907625b4d52941139329bb59f586df12"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_1122f033af174c5a93ef1a84b758d9c1" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o1"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ed0b4f20870741ba9cf16e6fc6b803f1"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_8e74eba1f40c46618dc95ea387bd6c0b" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o2"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_93a5281dc2de4a889c8b33a3f910f5d5"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_ticket_opcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_ticket_opcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_ticket_opcmp_fs"/>
+    </children>
+    <element xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_ticket"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ticket_bnd" x="440" y="320" width="320" height="270"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_triage_shape" type="Class_Shape" fontName="Segoe UI">
+    <children xmi:type="notation:DecorationNode" xmi:id="_triage_name" type="Class_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_triage_attrcmp" type="Class_AttributeCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_2d2449b8e84143a69ce55ce3254fc673" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_triage_a0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_bdd40dcb9b8d48b5a3e38d36c756e8a1"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_7c16206b1d434025a18da9f96a55f0ec" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_triage_a1"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_8a91f553941146d6ae2da0d9b895f61c"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_1fa0c08ca46a4ef095f9a17d3a1da1a5" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_triage_a2"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_de5946f8f7694da6b71d0f7ce3a497fa"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_triage_attrcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_triage_attrcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_triage_attrcmp_fs"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_triage_opcmp" type="Class_OperationCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_305fded2f3e8469ca178051fe45bf1bb" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_triage_o0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_f73c7f7e84a5429b9f87ea7b10f1f3b7"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_triage_opcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_triage_opcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_triage_opcmp_fs"/>
+    </children>
+    <element xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_triage"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_triage_bnd" x="860" y="320" width="300" height="130"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_proof_shape" type="Class_Shape" fontName="Segoe UI">
+    <children xmi:type="notation:DecorationNode" xmi:id="_proof_name" type="Class_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_proof_attrcmp" type="Class_AttributeCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_6f0fe171fd914d55a17bab9a4735f6c0" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_proof_a0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_a0b43b08b9de4058be771435d7df018d"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_752f59623dc24baa908a4ede15f2c842" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_proof_a1"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_201b671c3ecf4fd09198474d2dcf05af"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_cff1caf135834a33a0a3ec8eb4176638" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_proof_a2"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b1cf7d1fd5344c42a4d8603b712d8721"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_proof_attrcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_proof_attrcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_proof_attrcmp_fs"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_proof_opcmp" type="Class_OperationCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_c2592fc7353b4966a0c308cddd5526f3" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_proof_o0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b34d1be746f5478bb016bebc98c7c942"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_proof_opcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_proof_opcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_proof_opcmp_fs"/>
+    </children>
+    <element xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_proof"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_proof_bnd" x="180" y="700" width="280" height="110"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_part_shape" type="Class_Shape" fontName="Segoe UI">
+    <children xmi:type="notation:DecorationNode" xmi:id="_part_name" type="Class_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_part_attrcmp" type="Class_AttributeCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_9fbf656b6fd543aeb41bc2859d7c5dab" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_part_a2"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_8d5aac5fee1b443f816322cc55753f3d"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_8bcff3f599ff49cbb8caabac7cadc1eb" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_part_a0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_96730cc632c145018254b6d0119a0ea1"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_f62be789ee7d4ef1a2eebce2a1245065" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_part_a3"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_7c8acbc6a8894165be5c4da6f80c838b"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_part_attrcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_part_attrcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_part_attrcmp_fs"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_part_opcmp" type="Class_OperationCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_b58ee6dd208d417f824afb101e69bddd" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_part_o0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_8d79cffb2f79445b9a84a90826157a1a"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_5d0972778d9f4f1ebe5f1919f5825d95" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_part_o1"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_19049ad794f848da8aab9350d297b3ed"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_part_opcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_part_opcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_part_opcmp_fs"/>
+    </children>
+    <element xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_part"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_part_bnd" x="720" y="680" width="290" height="130"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_callout_shape" type="Class_Shape" fontName="Segoe UI">
+    <children xmi:type="notation:DecorationNode" xmi:id="_callout_name" type="Class_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_callout_attrcmp" type="Class_AttributeCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_d7357c2fdcb14f5f87738e5d6fa44b50" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_callout_a0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_82e6953d7f71427f8f5e5bc2dd389709"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_ce6db5c5fec1476cbfceceb51b8ed6f8" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_callout_a1"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_12991d9e0ce745828631199becfc22ac"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_e5be33a96b7b4f3cad8aa0cbda2f924e" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_callout_a2"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_14f490161556466792d100770409af77"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_ac49892b80a946bb854f0167a5e435eb" type="Property_ClassAttributeLabel">
+        <element xmi:type="uml:Property" href="MaintenanceServiceClass.uml#_callout_a3"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_f66afe4f704340e49f238cbda2f77c3b"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_callout_attrcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_callout_attrcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_callout_attrcmp_fs"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_callout_opcmp" type="Class_OperationCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_db1c14c3806848c98ec7007355d365d6" type="Operation_ClassOperationLabel">
+        <element xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_callout_o0"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_92dca5d8219542a8bd842516aa0b4164"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_callout_opcmp_ts"/>
+      <styles xmi:type="notation:SortingStyle" xmi:id="_callout_opcmp_ss"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_callout_opcmp_fs"/>
+    </children>
+    <element xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_callout"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_callout_bnd" x="70" y="320" width="290" height="150"/>
+  </children>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_GG-LcPC7EfGgT_-SMoWvZA" diagramKindId="org.eclipse.papyrus.uml.diagram.class">
+    <owner xmi:type="uml:Model" href="MaintenanceServiceClass.uml#_model"/>
+  </styles>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_GG-LcfC7EfGgT_-SMoWvZA" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <element xmi:type="uml:Model" href="MaintenanceServiceClass.uml#_model"/>
+  <edges xmi:type="notation:Edge" xmi:id="_e_ticket_triage_edge" type="Association_Edge" source="_ticket_shape" target="_triage_shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_e_ticket_triage_edge_target_mult" type="Association_TargetMultiplicityLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_e_ticket_triage_edge_target_mult_style" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_e_ticket_triage_edge_target_mult_loc" x="-42" y="11"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_e_ticket_triage_edge_source_mult" type="Association_SourceMultiplicityLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_e_ticket_triage_edge_source_mult_style" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_e_ticket_triage_edge_source_mult_loc" x="-9" y="19"/>
+    </children>
+    <element xmi:type="uml:Association" href="MaintenanceServiceClass.uml#_e_ticket_triage"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_e_ticket_triage_bp" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_e_ticket_callout_edge" type="Association_Edge" source="_ticket_shape" target="_callout_shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_e_ticket_callout_edge_target_mult" type="Association_TargetMultiplicityLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_e_ticket_callout_edge_target_mult_style" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_e_ticket_callout_edge_target_mult_loc" x="-3" y="-11"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_e_ticket_callout_edge_source_mult" type="Association_SourceMultiplicityLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_e_ticket_callout_edge_source_mult_style" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_e_ticket_callout_edge_source_mult_loc" x="23" y="-22"/>
+    </children>
+    <element xmi:type="uml:Association" href="MaintenanceServiceClass.uml#_e_ticket_callout"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_e_ticket_callout_bp" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_CogJkPD0EfGgT_-SMoWvZA" type="Association_Edge" source="_ticket_shape" target="_proof_shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_CogJk_D0EfGgT_-SMoWvZA" type="Association_StereotypeLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_1w89cPD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CogJlPD0EfGgT_-SMoWvZA" y="-19"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_CogJlfD0EfGgT_-SMoWvZA" type="Association_NameLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_1xLm8PD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CogJlvD0EfGgT_-SMoWvZA" x="1" y="17"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_CogJl_D0EfGgT_-SMoWvZA" type="Association_TargetRoleLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_1xV_APD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CogJmPD0EfGgT_-SMoWvZA" x="25" y="-19"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_CogJmfD0EfGgT_-SMoWvZA" type="Association_SourceRoleLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_1xbekPD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CogJmvD0EfGgT_-SMoWvZA" x="-26" y="17"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_CogJm_D0EfGgT_-SMoWvZA" type="Association_SourceMultiplicityLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_1xg-IPD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CogJnPD0EfGgT_-SMoWvZA" x="25" y="17"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_CogJnfD0EfGgT_-SMoWvZA" type="Association_TargetMultiplicityLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_1xrWMPD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CogJnvD0EfGgT_-SMoWvZA" x="-27" y="-17"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_CogJkfD0EfGgT_-SMoWvZA"/>
+    <element xmi:type="uml:Association" href="MaintenanceServiceClass.uml#_Cn5soPD0EfGgT_-SMoWvZA"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_CogJkvD0EfGgT_-SMoWvZA" points="[480, 590, -643984, -643984]$[340, 700, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CpQ-kPD0EfGgT_-SMoWvZA" id="(0.125,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_CpQ-kfD0EfGgT_-SMoWvZA" id="(0.8571428571428571,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_LzfScPD0EfGgT_-SMoWvZA" type="Association_Edge" source="_ticket_shape" target="_part_shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Lzf5gPD0EfGgT_-SMoWvZA" type="Association_StereotypeLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_xq5HAPD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Lzf5gfD0EfGgT_-SMoWvZA" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Lzf5gvD0EfGgT_-SMoWvZA" type="Association_NameLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_xrIXkPD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Lzf5g_D0EfGgT_-SMoWvZA" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Lzf5hPD0EfGgT_-SMoWvZA" type="Association_TargetRoleLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_xrT9wPD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Lzf5hfD0EfGgT_-SMoWvZA" x="18" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Lzf5hvD0EfGgT_-SMoWvZA" type="Association_SourceRoleLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_xrfj8PD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Lzf5h_D0EfGgT_-SMoWvZA" x="-18" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Lzf5iPD0EfGgT_-SMoWvZA" type="Association_SourceMultiplicityLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_xrot4PD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Lzf5ifD0EfGgT_-SMoWvZA" x="18" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Lzf5ivD0EfGgT_-SMoWvZA" type="Association_TargetMultiplicityLabel">
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_xrvbkPD1EfGgT_-SMoWvZA" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Lzf5i_D0EfGgT_-SMoWvZA" x="-18" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_LzfScfD0EfGgT_-SMoWvZA"/>
+    <element xmi:type="uml:Association" href="MaintenanceServiceClass.uml#_LzWIgPD0EfGgT_-SMoWvZA"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_LzfScvD0EfGgT_-SMoWvZA" points="[620, 590, -643984, -643984]$[620, 710, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_L0c7wPD0EfGgT_-SMoWvZA" id="(0.8125,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_L0c7wfD0EfGgT_-SMoWvZA" id="(0.3448275862068966,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_PGBaMPD0EfGgT_-SMoWvZA" type="Association_Edge" source="_svc_shape" target="_ticket_shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_PGBaM_D0EfGgT_-SMoWvZA" type="Association_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_PGBaNPD0EfGgT_-SMoWvZA" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_PGBaNfD0EfGgT_-SMoWvZA" type="Association_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_PGBaNvD0EfGgT_-SMoWvZA" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_PGCBQPD0EfGgT_-SMoWvZA" type="Association_TargetRoleLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_PGCBQfD0EfGgT_-SMoWvZA" y="-20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_PGCBQvD0EfGgT_-SMoWvZA" type="Association_SourceRoleLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_PGCBQ_D0EfGgT_-SMoWvZA" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_PGCBRPD0EfGgT_-SMoWvZA" type="Association_SourceMultiplicityLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_PGCBRfD0EfGgT_-SMoWvZA" y="20"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_PGCBRvD0EfGgT_-SMoWvZA" type="Association_TargetMultiplicityLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_PGCBR_D0EfGgT_-SMoWvZA" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_PGBaMfD0EfGgT_-SMoWvZA"/>
+    <element xmi:type="uml:Association" href="MaintenanceServiceClass.uml#_PF7TkPD0EfGgT_-SMoWvZA"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_PGBaMvD0EfGgT_-SMoWvZA" points="[600, 190, -643984, -643984]$[600, 320, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PG0EYPD0EfGgT_-SMoWvZA" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PG0EYfD0EfGgT_-SMoWvZA" id="(0.5,0.0)"/>
+  </edges>
+</notation:Diagram>
