@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_mlbs8PNPEfGSkspmpBKqEA" name="SequenceDiagram">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_mo53sPNPEfGSkspmpBKqEA">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_sdPkgImpClass">
+    <importedPackage xmi:type="uml:Model" href="MaintenanceServiceClass.uml#_model"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_prYKMPNPEfGSkspmpBKqEA" name="MaintenanceService Internal Behaviour">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sdP001" name="service">
+      <type xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_svc"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sdP003" name="ticket">
+      <type xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_ticket"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sdP005" name="triage">
+      <type xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_triage"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sdP007" name="part">
+      <type xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_part"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sdP009" name="proof">
+      <type xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_proof"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sdP011" name="callout">
+      <type xmi:type="uml:Class" href="MaintenanceServiceClass.uml#_callout"/>
+    </ownedAttribute>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_S3xaEPNQEfGSkspmpBKqEA" name=":MaintenanceService" represents="_sdP001" coveredBy="_sdE013 _sdE016 _sdE022 _sdE024 _sdE026 _sdX014 _sdE028 _sdE031 _sdE035 _sdX029 _sdE037 _sdE040 _sdE044 _sdX038 _sdE050 _sdE053 _sdE062 _sdE067 _sdE072 _sdE077 _sdE081 _sdX051 _sdE086 _sdE089 _sdE092 _sdE097 _sdE101 _sdX087 _sdE103 _sdE106 _sdE110 _sdX104 _ibB2EPQgEfGTfpm2P4addQ _sdCF057 _sdCF045"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_sdLL002" name=":MaintenanceTicket" represents="_sdP003" coveredBy="_sdE032 _sdE034 _sdX033 _sdE041 _sdE043 _sdX042 _sdE073 _sdE075 _sdX074 _sdE078 _sdE080 _sdX079 _sdE098 _sdE100 _sdX099 _sdE107 _sdE109 _sdX108 _sdCF045 _sdCF057"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_sdLL004" name=":TriageResult" represents="_sdP005" coveredBy="_sdE017 _sdE019 _sdX018 _sdE021 _sdE025 _sdCF045 _sdCF057"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_sdLL006" name=":SparePartUsage" represents="_sdP007" coveredBy="_sdE054 _sdE056 _sdX055 _sdE063 _sdE065 _sdX064 _sdCF045 _sdCF057"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_sdLL008" name=":ProofOfRepair" represents="_sdP009" coveredBy="_sdE068 _sdE070 _sdX069 _sdCF045 _sdCF057"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_sdLL010" name=":ContractorCallout" represents="_sdP011" coveredBy="_sdE090 _sdE093 _sdE095 _sdX094 _sdCF045 _sdCF057"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE013" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM012"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX014" covered="_S3xaEPNQEfGSkspmpBKqEA" finish="_sdE026" start="_sdE013"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE016" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM015"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE017" covered="_sdLL004" message="_sdM015"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX018" covered="_sdLL004" finish="_sdE019" start="_sdE017"/>
+    <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE019" covered="_sdLL004" execution="_sdX018"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE021" covered="_sdLL004" message="_sdM020"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE022" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM020"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE024" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM023"/>
+    <fragment xmi:type="uml:DestructionOccurrenceSpecification" xmi:id="_sdE025" covered="_sdLL004" message="_sdM023"/>
+    <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE026" covered="_S3xaEPNQEfGSkspmpBKqEA" execution="_sdX014"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE028" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM027"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX029" covered="_S3xaEPNQEfGSkspmpBKqEA" finish="_sdE035" start="_sdE028"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE031" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM030"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE032" covered="_sdLL002" message="_sdM030"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX033" covered="_sdLL002" finish="_sdE034" start="_sdE032"/>
+    <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE034" covered="_sdLL002" execution="_sdX033"/>
+    <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE035" covered="_S3xaEPNQEfGSkspmpBKqEA" execution="_sdX029"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE037" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM036"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX038" covered="_S3xaEPNQEfGSkspmpBKqEA" finish="_sdE044" start="_sdE037"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE040" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM039"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE041" covered="_sdLL002" message="_sdM039"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX042" covered="_sdLL002" finish="_sdE043" start="_sdE041"/>
+    <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE043" covered="_sdLL002" execution="_sdX042"/>
+    <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE044" covered="_S3xaEPNQEfGSkspmpBKqEA" execution="_sdX038"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_sdCF045" covered="_S3xaEPNQEfGSkspmpBKqEA _sdLL008 _sdLL002 _sdLL006 _sdLL004 _sdLL010" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_sdOP046">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE053" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM052"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE054" covered="_sdLL006" message="_sdM052"/>
+        <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX055" covered="_sdLL006" finish="_sdE056" start="_sdE054"/>
+        <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE056" covered="_sdLL006" execution="_sdX055"/>
+        <fragment xmi:type="uml:CombinedFragment" xmi:id="_sdCF057" covered="_S3xaEPNQEfGSkspmpBKqEA _sdLL008 _sdLL002 _sdLL006 _sdLL004 _sdLL010" interactionOperator="opt">
+          <operand xmi:type="uml:InteractionOperand" xmi:id="_sdOP058">
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE062" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM061"/>
+            <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE063" covered="_sdLL006" message="_sdM061"/>
+            <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX064" covered="_sdLL006" finish="_sdE065" start="_sdE063"/>
+            <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE065" covered="_sdLL006" execution="_sdX064"/>
+            <guard xmi:type="uml:InteractionConstraint" xmi:id="_sdG059">
+              <specification xmi:type="uml:LiteralString" xmi:id="_sdS060" value="stock below threshold"/>
+            </guard>
+          </operand>
+        </fragment>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE067" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM066"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE068" covered="_sdLL008" message="_sdM066"/>
+        <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX069" covered="_sdLL008" finish="_sdE070" start="_sdE068"/>
+        <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE070" covered="_sdLL008" execution="_sdX069"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE072" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM071"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE073" covered="_sdLL002" message="_sdM071"/>
+        <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX074" covered="_sdLL002" finish="_sdE075" start="_sdE073"/>
+        <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE075" covered="_sdLL002" execution="_sdX074"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE077" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM076"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE078" covered="_sdLL002" message="_sdM076"/>
+        <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX079" covered="_sdLL002" finish="_sdE080" start="_sdE078"/>
+        <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE080" covered="_sdLL002" execution="_sdX079"/>
+        <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE081" covered="_S3xaEPNQEfGSkspmpBKqEA" execution="_sdX051"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_sdG047">
+          <specification xmi:type="uml:LiteralString" xmi:id="_sdS048" value="repair can be done on site"/>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_sdOP082">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE089" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM088"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE090" covered="_sdLL010" message="_sdM088"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE092" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM091"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE093" covered="_sdLL010" message="_sdM091"/>
+        <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX094" covered="_sdLL010" finish="_sdE095" start="_sdE093"/>
+        <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE095" covered="_sdLL010" execution="_sdX094"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE097" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM096"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE098" covered="_sdLL002" message="_sdM096"/>
+        <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX099" covered="_sdLL002" finish="_sdE100" start="_sdE098"/>
+        <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE100" covered="_sdLL002" execution="_sdX099"/>
+        <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE101" covered="_S3xaEPNQEfGSkspmpBKqEA" execution="_sdX087"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_sdG083">
+          <specification xmi:type="uml:LiteralString" xmi:id="_sdS084" value="else"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE050" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM049"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX051" covered="_S3xaEPNQEfGSkspmpBKqEA" finish="_sdE081" start="_sdE050"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE086" covered="_S3xaEPNQEfGSkspmpBKqEA"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX087" covered="_S3xaEPNQEfGSkspmpBKqEA" finish="_sdE101" start="_sdE086"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE103" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM102"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX104" covered="_S3xaEPNQEfGSkspmpBKqEA" finish="_sdE110" start="_sdE103"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE106" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_sdM105"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sdE107" covered="_sdLL002" message="_sdM105"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_sdX108" covered="_sdLL002" finish="_sdE109" start="_sdE107"/>
+    <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE109" covered="_sdLL002" execution="_sdX108"/>
+    <fragment xmi:type="uml:ExecutionOccurrenceSpecification" xmi:id="_sdE110" covered="_S3xaEPNQEfGSkspmpBKqEA" execution="_sdX104"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ibB2EPQgEfGTfpm2P4addQ" name="Message69ReceiveEvent" covered="_S3xaEPNQEfGSkspmpBKqEA" message="_ibAn8PQgEfGTfpm2P4addQ"/>
+    <message xmi:type="uml:Message" xmi:id="_sdM012" name="receiveTicket(t: TicketData): MaintenanceTicket" receiveEvent="_sdE013">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM015" name="apply(t: MaintenanceTicket): void" receiveEvent="_sdE017" sendEvent="_sdE016">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_triage_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM020" name="" messageSort="reply" receiveEvent="_sdE022" sendEvent="_sdE021">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_triage_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM023" name="destroy" messageSort="deleteMessage" receiveEvent="_sdE025" sendEvent="_sdE024"/>
+    <message xmi:type="uml:Message" xmi:id="_sdM027" name="prioritiseTicket(id): Priority" receiveEvent="_sdE028">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o1"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM030" name="assignPriority(p): void" receiveEvent="_sdE032" sendEvent="_sdE031">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o1"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM036" name="claimTicket(id, wardenId): void" receiveEvent="_sdE037">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o2"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM039" name="updateStatus(s: Status): void" receiveEvent="_sdE041" sendEvent="_sdE040">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM049" name="resolveOnSite(id, notes): void" receiveEvent="_sdE050">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o3"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM052" name="decrementStock(): void" receiveEvent="_sdE054" sendEvent="_sdE053">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_part_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM061" name="flagReorder(): void" messageSort="asynchCall" receiveEvent="_sdE063" sendEvent="_sdE062">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_part_o1"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM066" name="capture(): void" receiveEvent="_sdE068" sendEvent="_sdE067">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_proof_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM071" name="recordResolution(notes): void" receiveEvent="_sdE073" sendEvent="_sdE072">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o2"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM076" name="updateStatus(s: Status): void" receiveEvent="_sdE078" sendEvent="_sdE077">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM088" name="create" messageSort="createMessage" receiveEvent="_sdE090" sendEvent="_sdE089"/>
+    <message xmi:type="uml:Message" xmi:id="_sdM091" name="dispatch(): void" messageSort="asynchCall" receiveEvent="_sdE093" sendEvent="_sdE092">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_callout_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM096" name="updateStatus(s: Status): void" receiveEvent="_sdE098" sendEvent="_sdE097">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM102" name="closeTicket(id): void" receiveEvent="_sdE103">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_svc_o5"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_sdM105" name="updateStatus(s: Status): void" receiveEvent="_sdE107" sendEvent="_sdE106">
+      <signature xmi:type="uml:Operation" href="MaintenanceServiceClass.uml#_ticket_o0"/>
+    </message>
+    <message xmi:type="uml:Message" xmi:id="_ibAn8PQgEfGTfpm2P4addQ" name="escalate(id, type, emergency): ContractorCallout" messageSort="asynchCall" receiveEvent="_ibB2EPQgEfGTfpm2P4addQ"/>
+  </packagedElement>
+</uml:Model>
